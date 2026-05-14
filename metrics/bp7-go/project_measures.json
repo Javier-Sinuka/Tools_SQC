@@ -1,0 +1,178 @@
+{
+  "component": {
+    "key": "Javier-Sinuka_dtn7-go",
+    "name": "dtn7-go",
+    "qualifier": "TRK",
+    "branch": null,
+    "measures": [
+      {
+        "metric": "complexity",
+        "value": "2155"
+      },
+      {
+        "metric": "functions",
+        "value": "652"
+      },
+      {
+        "metric": "statements",
+        "value": "5126"
+      },
+      {
+        "metric": "sqale_index",
+        "value": "569",
+        "bestValue": false
+      },
+      {
+        "metric": "sqale_rating",
+        "value": "1.0",
+        "bestValue": true
+      },
+      {
+        "metric": "bugs",
+        "value": "0",
+        "bestValue": true
+      },
+      {
+        "metric": "ncloc",
+        "value": "11290"
+      },
+      {
+        "metric": "reliability_remediation_effort",
+        "value": "0",
+        "bestValue": true
+      },
+      {
+        "metric": "lines",
+        "value": "15666"
+      },
+      {
+        "metric": "reliability_rating",
+        "value": "1.0",
+        "bestValue": true
+      },
+      {
+        "metric": "code_smells",
+        "value": "74",
+        "bestValue": false
+      },
+      {
+        "metric": "security_rating",
+        "value": "4.0",
+        "bestValue": false
+      },
+      {
+        "metric": "sqale_debt_ratio",
+        "value": "0.2",
+        "bestValue": false
+      },
+      {
+        "metric": "comment_lines_density",
+        "value": "12.5",
+        "bestValue": false
+      },
+      {
+        "metric": "comment_lines",
+        "value": "1618"
+      },
+      {
+        "metric": "cognitive_complexity",
+        "value": "2148",
+        "bestValue": false
+      },
+      {
+        "metric": "files",
+        "value": "105"
+      },
+      {
+        "metric": "vulnerabilities",
+        "value": "2",
+        "bestValue": false
+      },
+      {
+        "metric": "duplicated_lines_density",
+        "value": "3.5",
+        "bestValue": false
+      },
+      {
+        "metric": "duplicated_lines",
+        "value": "553",
+        "bestValue": false
+      },
+      {
+        "metric": "security_remediation_effort",
+        "value": "10",
+        "bestValue": false
+      },
+      {
+        "metric": "security_hotspots_reviewed",
+        "value": "0.0",
+        "bestValue": false
+      },
+      {
+        "metric": "accepted_issues",
+        "value": "0",
+        "bestValue": true
+      },
+      {
+        "metric": "duplicated_files",
+        "value": "9",
+        "bestValue": false
+      },
+      {
+        "metric": "violations",
+        "value": "76",
+        "bestValue": false
+      },
+      {
+        "metric": "security_hotspots",
+        "value": "2",
+        "bestValue": false
+      },
+      {
+        "metric": "security_review_rating",
+        "value": "5.0",
+        "bestValue": false
+      },
+      {
+        "metric": "duplicated_blocks",
+        "value": "19",
+        "bestValue": false
+      },
+      {
+        "metric": "open_issues",
+        "value": "76",
+        "bestValue": false
+      },
+      {
+        "metric": "blocker_violations",
+        "value": "0",
+        "bestValue": true
+      },
+      {
+        "metric": "minor_violations",
+        "value": "12",
+        "bestValue": false
+      },
+      {
+        "metric": "info_violations",
+        "value": "20",
+        "bestValue": false
+      },
+      {
+        "metric": "major_violations",
+        "value": "2",
+        "bestValue": false
+      },
+      {
+        "metric": "false_positive_issues",
+        "value": "0",
+        "bestValue": true
+      },
+      {
+        "metric": "critical_violations",
+        "value": "42",
+        "bestValue": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,2441 @@
+{
+  "project": "Javier-Sinuka_bp7-rs",
+  "branch": null,
+  "total": 43,
+  "issues": [
+    {
+      "key": "AZ4ni6yKMCNCfLPDA-IO",
+      "rule": "docker:S6596",
+      "severity": "MAJOR",
+      "component": "Javier-Sinuka_bp7-rs:.devcontainer/Dockerfile",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 1,
+      "hash": "b447e3c760959922ff05f9620aa9307a",
+      "textRange": {
+        "startLine": 1,
+        "endLine": 1,
+        "startOffset": 5,
+        "endOffset": 18
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Use a specific version tag for the image.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "12753781+lewimbes@users.noreply.github.com",
+      "tags": [],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2025-10-10T09:07:01+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni61GMCNCfLPDA-I6",
+      "rule": "text:S8570",
+      "severity": "MAJOR",
+      "component": "Javier-Sinuka_bp7-rs:Cargo.toml",
+      "project": "Javier-Sinuka_bp7-rs",
+      "flows": [],
+      "status": "OPEN",
+      "message": "Dependency versions are not predictable if the lock file (Cargo.lock) is missing.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "12753781+lewimbes@users.noreply.github.com",
+      "tags": [],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2025-09-17T09:48:41+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "VULNERABILITY",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni61OMCNCfLPDA-I7",
+      "rule": "text:S8570",
+      "severity": "MAJOR",
+      "component": "Javier-Sinuka_bp7-rs:fuzz/Cargo.toml",
+      "project": "Javier-Sinuka_bp7-rs",
+      "flows": [],
+      "status": "OPEN",
+      "message": "Dependency versions are not predictable if the lock file (Cargo.lock) is missing.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "12753781+lewimbes@users.noreply.github.com",
+      "tags": [],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2025-09-17T09:48:41+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "VULNERABILITY",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6ywMCNCfLPDA-I3",
+      "rule": "text:S8570",
+      "severity": "MAJOR",
+      "component": "Javier-Sinuka_bp7-rs:hfuzz-bp7/Cargo.toml",
+      "project": "Javier-Sinuka_bp7-rs",
+      "flows": [],
+      "status": "OPEN",
+      "message": "Dependency versions are not predictable if the lock file (Cargo.lock) is missing.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "12753781+lewimbes@users.noreply.github.com",
+      "tags": [],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2025-09-17T09:48:41+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "VULNERABILITY",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni60_MCNCfLPDA-I5",
+      "rule": "shelldre:S7688",
+      "severity": "MAJOR",
+      "component": "Javier-Sinuka_bp7-rs:release.sh",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 9,
+      "hash": "23a4bf55974d023edfee1f815a9b1e1d",
+      "textRange": {
+        "startLine": 9,
+        "endLine": 9,
+        "startOffset": 4,
+        "endOffset": 5
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Use '[[' instead of '[' for conditional tests. The '[[' construct is safer and more feature-rich.",
+      "effort": "2min",
+      "debt": "2min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "bash",
+        "best-practices",
+        "scripting",
+        "shell"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2023-11-24T09:14:41+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni60_MCNCfLPDA-I4",
+      "rule": "shelldre:S7688",
+      "severity": "MAJOR",
+      "component": "Javier-Sinuka_bp7-rs:release.sh",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 4,
+      "hash": "079ce39d06adc61dc390cebbad3c1a2a",
+      "textRange": {
+        "startLine": 4,
+        "endLine": 4,
+        "startOffset": 3,
+        "endOffset": 4
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Use '[[' instead of '[' for conditional tests. The '[[' construct is safer and more feature-rich.",
+      "effort": "2min",
+      "debt": "2min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "bash",
+        "best-practices",
+        "scripting",
+        "shell"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2021-09-10T06:23:43+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yoMCNCfLPDA-I1",
+      "rule": "javascript:S3504",
+      "severity": "CRITICAL",
+      "component": "Javier-Sinuka_bp7-rs:examples/ffi/bp7-test.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 16,
+      "hash": "60139074559b1153cce698514bc79a91",
+      "textRange": {
+        "startLine": 16,
+        "endLine": 16,
+        "startOffset": 4,
+        "endOffset": 12
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected var, use let or const instead.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "bad-practice",
+        "es2015"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2021-08-05T21:48:57+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yoMCNCfLPDA-I2",
+      "rule": "javascript:S3504",
+      "severity": "CRITICAL",
+      "component": "Javier-Sinuka_bp7-rs:examples/ffi/bp7-test.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 18,
+      "hash": "283dd20cb885fee08a64316194635dd5",
+      "textRange": {
+        "startLine": 18,
+        "endLine": 18,
+        "startOffset": 4,
+        "endOffset": 12
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected var, use let or const instead.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "bad-practice",
+        "es2015"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2021-08-05T21:48:57+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6ySMCNCfLPDA-IQ",
+      "rule": "Web:S5254",
+      "severity": "MAJOR",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/index.html",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 2,
+      "hash": "166248a6129a1e4370d20adc2d4c23f3",
+      "textRange": {
+        "startLine": 2,
+        "endLine": 2,
+        "startOffset": 0,
+        "endOffset": 6
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Add \"lang\" and/or \"xml:lang\" attributes to this \"<html>\" element",
+      "effort": "2min",
+      "debt": "2min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "accessibility",
+        "wcag2-a"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "BUG",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6ySMCNCfLPDA-IS",
+      "rule": "Web:PageWithoutTitleCheck",
+      "severity": "MAJOR",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/index.html",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 4,
+      "hash": "babd0daf38a8ba8a6c33c4d1d354eb56",
+      "textRange": {
+        "startLine": 4,
+        "endLine": 4,
+        "startOffset": 0,
+        "endOffset": 6
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Add a <title> tag to this page.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "user-experience"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "BUG",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6ySMCNCfLPDA-IR",
+      "rule": "Web:AvoidCommentedOutCodeCheck",
+      "severity": "MAJOR",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/index.html",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 7,
+      "hash": "1d785d68d181ddfaef1df8e7e3053cc3",
+      "textRange": {
+        "startLine": 7,
+        "endLine": 7,
+        "startOffset": 0,
+        "endOffset": 119
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Remove this commented out code.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "unused"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6ySMCNCfLPDA-IT",
+      "rule": "Web:ImgWithoutAltCheck",
+      "severity": "MINOR",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/index.html",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 34,
+      "hash": "c3545473ec92f580b36aa0a9bb294169",
+      "textRange": {
+        "startLine": 34,
+        "endLine": 34,
+        "startOffset": 8,
+        "endOffset": 72
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Add an \"alt\" attribute to this image.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "accessibility",
+        "wcag2-a"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6ySMCNCfLPDA-IU",
+      "rule": "Web:S7930",
+      "severity": "CRITICAL",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/index.html",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 82,
+      "hash": "21573c8fc06082b670e5251106b8737e",
+      "textRange": {
+        "startLine": 82,
+        "endLine": 82,
+        "startOffset": 44,
+        "endOffset": 119
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Duplicate id \"hop_count\" found. First occurrence was on line 80.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "accessibility",
+        "html",
+        "web"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "BUG",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        },
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yhMCNCfLPDA-I0",
+      "rule": "css:S7924",
+      "severity": "MAJOR",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.css",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 38,
+      "hash": "2445228470ab1cad736c42bd36136372",
+      "textRange": {
+        "startLine": 38,
+        "endLine": 38,
+        "startOffset": 4,
+        "endOffset": 24
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Text does not meet the minimal contrast requirement with its background.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "accessibility",
+        "contrast",
+        "css",
+        "wcag"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-IV",
+      "rule": "javascript:S3504",
+      "severity": "CRITICAL",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 9,
+      "hash": "3ee57de72de6ef55e95808562647ae9c",
+      "textRange": {
+        "startLine": 9,
+        "endLine": 9,
+        "startOffset": 4,
+        "endOffset": 14
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected var, use let or const instead.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "bad-practice",
+        "es2015"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-IW",
+      "rule": "javascript:S7773",
+      "severity": "MINOR",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 11,
+      "hash": "abe1c2fdd181cd652d86ecb28ebafc07",
+      "textRange": {
+        "startLine": 11,
+        "endLine": 11,
+        "startOffset": 20,
+        "endOffset": 28
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Prefer `Number.parseInt` over `parseInt`.",
+      "effort": "2min",
+      "debt": "2min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "convention",
+        "es2015"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-IX",
+      "rule": "javascript:S3504",
+      "severity": "CRITICAL",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 19,
+      "hash": "fe12495452bd668c178c73cbb033bbc6",
+      "textRange": {
+        "startLine": 19,
+        "endLine": 19,
+        "startOffset": 8,
+        "endOffset": 13
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected var, use let or const instead.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "bad-practice",
+        "es2015"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-IY",
+      "rule": "javascript:S3504",
+      "severity": "CRITICAL",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 20,
+      "hash": "a8d482ef469eae15ffcc3a33c81590f5",
+      "textRange": {
+        "startLine": 20,
+        "endLine": 20,
+        "startOffset": 8,
+        "endOffset": 15
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected var, use let or const instead.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "bad-practice",
+        "es2015"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-IZ",
+      "rule": "javascript:S3504",
+      "severity": "CRITICAL",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 22,
+      "hash": "7e41f8666f2e3232307f025200353400",
+      "textRange": {
+        "startLine": 22,
+        "endLine": 22,
+        "startOffset": 8,
+        "endOffset": 16
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected var, use let or const instead.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "bad-practice",
+        "es2015"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-Ib",
+      "rule": "javascript:S3504",
+      "severity": "CRITICAL",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 35,
+      "hash": "c8c8a503940e0514317142cf1d9e9ccf",
+      "textRange": {
+        "startLine": 35,
+        "endLine": 35,
+        "startOffset": 8,
+        "endOffset": 13
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected var, use let or const instead.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "bad-practice",
+        "es2015"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-Ic",
+      "rule": "javascript:S3504",
+      "severity": "CRITICAL",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 36,
+      "hash": "a8d482ef469eae15ffcc3a33c81590f5",
+      "textRange": {
+        "startLine": 36,
+        "endLine": 36,
+        "startOffset": 8,
+        "endOffset": 15
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected var, use let or const instead.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "bad-practice",
+        "es2015"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-Id",
+      "rule": "javascript:S1481",
+      "severity": "MINOR",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 36,
+      "hash": "a8d482ef469eae15ffcc3a33c81590f5",
+      "textRange": {
+        "startLine": 36,
+        "endLine": 36,
+        "startOffset": 12,
+        "endOffset": 15
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Remove the declaration of the unused 'bid' variable.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "unused"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-Ie",
+      "rule": "javascript:S1854",
+      "severity": "MAJOR",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 36,
+      "hash": "a8d482ef469eae15ffcc3a33c81590f5",
+      "textRange": {
+        "startLine": 36,
+        "endLine": 36,
+        "startOffset": 12,
+        "endOffset": 15
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Remove this useless assignment to variable \"bid\".",
+      "effort": "1min",
+      "debt": "1min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "cwe",
+        "unused"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-If",
+      "rule": "javascript:S3504",
+      "severity": "CRITICAL",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 37,
+      "hash": "d86d789b1d5c060579d28ac11ca555c8",
+      "textRange": {
+        "startLine": 37,
+        "endLine": 37,
+        "startOffset": 8,
+        "endOffset": 19
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected var, use let or const instead.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "bad-practice",
+        "es2015"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-Ig",
+      "rule": "javascript:S3504",
+      "severity": "CRITICAL",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 38,
+      "hash": "27184f954e511e5fd8e7b24ce3c50c4b",
+      "textRange": {
+        "startLine": 38,
+        "endLine": 38,
+        "startOffset": 8,
+        "endOffset": 22
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected var, use let or const instead.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "bad-practice",
+        "es2015"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-Ih",
+      "rule": "javascript:S3504",
+      "severity": "CRITICAL",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 39,
+      "hash": "f4cb35306827750f558f8746ab436f7a",
+      "textRange": {
+        "startLine": 39,
+        "endLine": 39,
+        "startOffset": 8,
+        "endOffset": 25
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected var, use let or const instead.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "bad-practice",
+        "es2015"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-Ii",
+      "rule": "javascript:S3504",
+      "severity": "CRITICAL",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 40,
+      "hash": "b46939a260a78a86342ed4de5791ad64",
+      "textRange": {
+        "startLine": 40,
+        "endLine": 40,
+        "startOffset": 8,
+        "endOffset": 21
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected var, use let or const instead.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "bad-practice",
+        "es2015"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-Ij",
+      "rule": "javascript:S3504",
+      "severity": "CRITICAL",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 41,
+      "hash": "b2e86b077aad52a2d52dc48c0edb035e",
+      "textRange": {
+        "startLine": 41,
+        "endLine": 41,
+        "startOffset": 8,
+        "endOffset": 19
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected var, use let or const instead.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "bad-practice",
+        "es2015"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-Ik",
+      "rule": "javascript:S7758",
+      "severity": "MINOR",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 41,
+      "hash": "b2e86b077aad52a2d52dc48c0edb035e",
+      "textRange": {
+        "startLine": 41,
+        "endLine": 41,
+        "startOffset": 29,
+        "endOffset": 41
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Prefer `String.fromCodePoint()` over `String.fromCharCode()`.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "es2015",
+        "internationalization",
+        "unicode"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        },
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-Il",
+      "rule": "javascript:S3504",
+      "severity": "CRITICAL",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 48,
+      "hash": "b67d55db74607ab971cb40ab419e483b",
+      "textRange": {
+        "startLine": 48,
+        "endLine": 48,
+        "startOffset": 4,
+        "endOffset": 16
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected var, use let or const instead.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "bad-practice",
+        "es2015"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-Im",
+      "rule": "javascript:S3504",
+      "severity": "CRITICAL",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 95,
+      "hash": "dead694d56dd1366490ff5b931bc36f1",
+      "textRange": {
+        "startLine": 95,
+        "endLine": 95,
+        "startOffset": 8,
+        "endOffset": 22
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected var, use let or const instead.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "bad-practice",
+        "es2015"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-In",
+      "rule": "javascript:S1874",
+      "severity": "MINOR",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 95,
+      "hash": "dead694d56dd1366490ff5b931bc36f1",
+      "textRange": {
+        "startLine": 95,
+        "endLine": 95,
+        "startOffset": 34,
+        "endOffset": 45
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "The signature '(commandId: string, showUI?: boolean, value?: string): boolean' of 'document.execCommand' is deprecated.",
+      "effort": "15min",
+      "debt": "15min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "cwe",
+        "obsolete",
+        "type-dependent"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-Io",
+      "rule": "javascript:S3504",
+      "severity": "CRITICAL",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 96,
+      "hash": "3d15f54c42b47913f6855fb2740cdf4c",
+      "textRange": {
+        "startLine": 96,
+        "endLine": 96,
+        "startOffset": 8,
+        "endOffset": 15
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected var, use let or const instead.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "bad-practice",
+        "es2015"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-Ip",
+      "rule": "javascript:S2486",
+      "severity": "MINOR",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 98,
+      "hash": "9dcd66fc3d98a347c205c43e822e7ebd",
+      "textRange": {
+        "startLine": 98,
+        "endLine": 100,
+        "startOffset": 6,
+        "endOffset": 5
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Handle this exception or don't catch it at all.",
+      "effort": "1h",
+      "debt": "1h",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "cwe",
+        "error-handling",
+        "suspicious"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-Iq",
+      "rule": "javascript:S7762",
+      "severity": "MAJOR",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 102,
+      "hash": "616994ef682cc378a801072f73b666d5",
+      "textRange": {
+        "startLine": 102,
+        "endLine": 102,
+        "startOffset": 4,
+        "endOffset": 39
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Prefer `childNode.remove()` over `parentNode.removeChild(childNode)`.",
+      "effort": "2min",
+      "debt": "2min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "dom",
+        "javascript",
+        "modernize"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "EFFICIENT",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-Ir",
+      "rule": "javascript:S3504",
+      "severity": "CRITICAL",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 107,
+      "hash": "04499e31e7272e8e1089196e15215702",
+      "textRange": {
+        "startLine": 107,
+        "endLine": 107,
+        "startOffset": 4,
+        "endOffset": 18
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected var, use let or const instead.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "bad-practice",
+        "es2015"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-Is",
+      "rule": "javascript:S3504",
+      "severity": "CRITICAL",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 108,
+      "hash": "11f13172ae3373a914363b8466a8f15d",
+      "textRange": {
+        "startLine": 108,
+        "endLine": 108,
+        "startOffset": 4,
+        "endOffset": 20
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected var, use let or const instead.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "bad-practice",
+        "es2015"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-It",
+      "rule": "javascript:S3504",
+      "severity": "CRITICAL",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 109,
+      "hash": "be9f3a53def2a6509cf23e7c7ee45edb",
+      "textRange": {
+        "startLine": 109,
+        "endLine": 109,
+        "startOffset": 4,
+        "endOffset": 11
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected var, use let or const instead.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "bad-practice",
+        "es2015"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-Iu",
+      "rule": "javascript:S3504",
+      "severity": "CRITICAL",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 112,
+      "hash": "2465ea180696712338510a2d28b1f6aa",
+      "textRange": {
+        "startLine": 112,
+        "endLine": 112,
+        "startOffset": 8,
+        "endOffset": 13
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected var, use let or const instead.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "bad-practice",
+        "es2015"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-Iv",
+      "rule": "javascript:S3504",
+      "severity": "CRITICAL",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 114,
+      "hash": "a8d482ef469eae15ffcc3a33c81590f5",
+      "textRange": {
+        "startLine": 114,
+        "endLine": 114,
+        "startOffset": 12,
+        "endOffset": 19
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected var, use let or const instead.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "bad-practice",
+        "es2015"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-Iw",
+      "rule": "javascript:S1481",
+      "severity": "MINOR",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 114,
+      "hash": "a8d482ef469eae15ffcc3a33c81590f5",
+      "textRange": {
+        "startLine": 114,
+        "endLine": 114,
+        "startOffset": 16,
+        "endOffset": 19
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Remove the declaration of the unused 'bid' variable.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "unused"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-Ix",
+      "rule": "javascript:S1854",
+      "severity": "MAJOR",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 114,
+      "hash": "a8d482ef469eae15ffcc3a33c81590f5",
+      "textRange": {
+        "startLine": 114,
+        "endLine": 114,
+        "startOffset": 16,
+        "endOffset": 19
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Remove this useless assignment to variable \"bid\".",
+      "effort": "1min",
+      "debt": "1min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "cwe",
+        "unused"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4ni6yZMCNCfLPDA-Iy",
+      "rule": "javascript:S3504",
+      "severity": "CRITICAL",
+      "component": "Javier-Sinuka_bp7-rs:examples/bp7kit/main.js",
+      "project": "Javier-Sinuka_bp7-rs",
+      "line": 115,
+      "hash": "7e41f8666f2e3232307f025200353400",
+      "textRange": {
+        "startLine": 115,
+        "endLine": 115,
+        "startOffset": 12,
+        "endOffset": 20
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Unexpected var, use let or const instead.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "1264131+gh0st42@users.noreply.github.com",
+      "tags": [
+        "bad-practice",
+        "es2015"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2019-09-18T22:48:07+0000",
+      "updateDate": "2026-05-14T17:31:45+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "bp7-rs",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "b69f1b8e-2eb3-43b3-94e0-a2c33e60d598",
+      "lastChangeSource": "ANALYSIS"
+    }
+  ]
+}

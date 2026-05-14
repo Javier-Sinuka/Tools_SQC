@@ -1,0 +1,151 @@
+key,name,domain,type,description,direction,qualitative,hidden
+accepted_issues,Accepted Issues,Issues,INT,Accepted issues,-1,False,False
+new_technical_debt,Added Technical Debt,Maintainability,WORK_DUR,Added technical debt,-1,True,False
+analysis_from_sonarqube_9_4,Analysis From SonarQube 9.4,Issues,BOOL,Indicates whether the analysis has been run after the upgrade to SonarQube 9.4. It affects how the issues will be detected for branches that use reference branch as the strategy for detecting new code.,0,False,True
+high_impact_accepted_issues,Blocker and High Severity Accepted Issues,Issues,INT,Accepted issues with blocker or high impact,-1,False,False
+blocker_violations,Blocker Issues,Issues,INT,Blocker issues,-1,True,False
+bugs,Bugs,Reliability,INT,Bugs,-1,False,False
+new_bugs_severity,Bugs Severity on New Code,Reliability,INT,Worst severity of new bug issues,-1,False,False
+classes,Classes,Size,INT,Classes,-1,False,False
+code_smells,Code Smells,Maintainability,INT,Code Smells,-1,False,False
+new_code_smells_severity,Code Smells Severity on New Code,Maintainability,INT,Worst severity of new code smell issues,-1,False,False
+cognitive_complexity,Cognitive Complexity,Complexity,INT,Cognitive complexity,-1,False,False
+comment_lines,Comment Lines,Size,INT,Number of comment lines,1,False,False
+comment_lines_density,Comments (%),Size,PERCENT,Comments balanced by ncloc + comment lines,1,True,False
+comment_lines_data,comment_lines_data,Size,DATA,,0,False,True
+branch_coverage,Condition Coverage,Coverage,PERCENT,Condition coverage,1,True,False
+new_branch_coverage,Condition Coverage on New Code,Coverage,PERCENT,Condition coverage of new/changed code,1,True,False
+conditions_to_cover,Conditions to Cover,Coverage,INT,Conditions to cover,-1,False,False
+new_conditions_to_cover,Conditions to Cover on New Code,Coverage,INT,Conditions to cover on new code,-1,False,False
+confirmed_issues,Confirmed Issues,Issues,INT,Confirmed issues,-1,True,False
+sca_count_any_issue,Count of dependency risks,DependencyRisks,INT,Count of dependency risks,-1,False,False
+sca_count_any_security,Count of dependency security risks,DependencyRisks,INT,Count of dependency security risks,-1,False,False
+sca_count_licensing,Count of licensing risks,DependencyRisks,INT,Count of licensing risks,-1,False,False
+sca_count_malware,Count of malware risks,DependencyRisks,INT,Count of malware risks,-1,False,False
+new_sca_count_any_issue,Count of new dependency risks,DependencyRisks,INT,Count of new dependency risks,-1,False,False
+new_sca_count_any_security,Count of new dependency security risks,DependencyRisks,INT,Count of new dependency security risks,-1,False,False
+new_sca_count_licensing,Count of new licensing risks,DependencyRisks,INT,Count of new licensing risks,-1,False,False
+new_sca_count_malware,Count of new malware risks,DependencyRisks,INT,Count of new malware risks,-1,False,False
+new_sca_count_vulnerability,Count of new vulnerability dependency risks,DependencyRisks,INT,Count of new vulnerability dependency risks,-1,False,False
+sca_count_vulnerability,Count of vulnerability dependency risks,DependencyRisks,INT,Count of vulnerability dependency risks,-1,False,False
+coverage,Coverage,Coverage,PERCENT,Coverage by tests,1,True,False
+new_coverage,Coverage on New Code,Coverage,PERCENT,Coverage of new/changed code,1,True,False
+critical_violations,Critical Issues,Issues,INT,Critical issues,-1,True,False
+complexity,Cyclomatic Complexity,Complexity,INT,Cyclomatic complexity,-1,False,False
+last_commit_date,Date of Last Commit,SCM,MILLISEC,,0,False,True
+sca_rating_any_issue,Dependency risk rating,DependencyRisks,RATING,Dependency risk rating,-1,False,False
+sca_rating_licensing,Dependency risk rating for licenses,DependencyRisks,RATING,Dependency risk rating for licenses,-1,False,False
+new_sca_rating_licensing,Dependency risk rating for licenses on new code,DependencyRisks,RATING,Dependency risk rating for licenses on new code,-1,False,False
+sca_rating_malware,Dependency risk rating for malware,DependencyRisks,RATING,Dependency risk rating for malware,-1,False,False
+new_sca_rating_malware,Dependency risk rating for malware on new code,DependencyRisks,RATING,Dependency risk rating for malware on new code,-1,False,False
+sca_rating_any_security,Dependency risk rating for security,DependencyRisks,RATING,Dependency risk rating for security,-1,False,False
+new_sca_rating_any_security,Dependency risk rating for security on new code,DependencyRisks,RATING,Dependency risk rating for security on new code,-1,False,False
+sca_rating_vulnerability,Dependency risk rating for vulnerabilities,DependencyRisks,RATING,Dependency risk rating for vulnerabilities,-1,False,False
+new_sca_rating_vulnerability,Dependency risk rating for vulnerabilities on new code,DependencyRisks,RATING,Dependency risk rating for vulnerabilities on new code,-1,False,False
+new_sca_rating_any_issue,Dependency risk rating on new code,DependencyRisks,RATING,Dependency risk rating on new code,-1,False,False
+development_cost,Development Cost,Maintainability,STRING,Development cost,-1,True,True
+new_development_cost,Development Cost on New Code,Maintainability,FLOAT,Development cost on new code,-1,True,True
+duplicated_blocks,Duplicated Blocks,Duplications,INT,Duplicated blocks,-1,True,False
+new_duplicated_blocks,Duplicated Blocks on New Code,Duplications,INT,Duplicated blocks on new code,-1,True,False
+duplicated_files,Duplicated Files,Duplications,INT,Duplicated files,-1,True,False
+duplicated_lines,Duplicated Lines,Duplications,INT,Duplicated lines,-1,True,False
+duplicated_lines_density,Duplicated Lines (%),Duplications,PERCENT,Duplicated lines balanced by statements,-1,True,False
+new_duplicated_lines_density,Duplicated Lines (%) on New Code,Duplications,PERCENT,Duplicated lines (%) on new code balanced by statements,-1,True,False
+new_duplicated_lines,Duplicated Lines on New Code,Duplications,INT,Duplicated Lines on New Code,-1,True,False
+duplications_data,Duplication Details,Duplications,DATA,Duplications details,0,False,False
+effort_to_reach_maintainability_rating_a,Effort to Reach Maintainability Rating A,Maintainability,WORK_DUR,Effort to reach maintainability rating A,-1,True,False
+executable_lines_data,executable_lines_data,Coverage,DATA,,0,False,True
+false_positive_issues,False Positive Issues,Issues,INT,False positive issues,-1,False,False
+files,Files,Size,INT,Number of files,-1,False,False
+functions,Functions,Size,INT,Functions,-1,False,False
+generated_lines,Generated Lines,Size,INT,Number of generated lines,-1,False,False
+generated_ncloc,Generated Lines of Code,Size,INT,Generated non Commenting Lines of Code,-1,False,False
+info_violations,Info Issues,Issues,INT,Info issues,-1,True,False
+violations,Issues,Issues,INT,Issues,-1,True,False
+line_coverage,Line Coverage,Coverage,PERCENT,Line coverage,1,True,False
+new_line_coverage,Line Coverage on New Code,Coverage,PERCENT,Line coverage of added/changed code,1,True,False
+lines,Lines,Size,INT,Lines,-1,False,False
+ncloc,Lines of Code,Size,INT,Non commenting lines of code,-1,False,False
+ncloc_language_distribution,Lines of Code Per Language,Size,DATA,Non Commenting Lines of Code Distributed By Language,-1,False,False
+lines_to_cover,Lines to Cover,Coverage,INT,Lines to cover,-1,False,False
+new_lines_to_cover,Lines to Cover on New Code,Coverage,INT,Lines to cover on new code,-1,False,False
+new_maintainability_issue_severity,Maintainability Issue Severity on New Code,Maintainability,INT,Worst severity of new maintainability issues,-1,False,False
+maintainability_issues,Maintainability Issues,Maintainability,DATA,Maintainability issues,0,False,False
+sqale_rating,Maintainability Rating,Maintainability,RATING,A-to-E rating based on the technical debt ratio,-1,True,False
+new_maintainability_rating,Maintainability Rating on New Code,Maintainability,RATING,Maintainability rating on new code,-1,True,False
+major_violations,Major Issues,Issues,INT,Major issues,-1,True,False
+minor_violations,Minor Issues,Issues,INT,Minor issues,-1,True,False
+ncloc_data,ncloc_data,Size,DATA,,0,False,True
+new_accepted_issues,New Accepted Issues,Issues,INT,New accepted issues,-1,False,False
+new_blocker_violations,New Blocker Issues,Issues,INT,New Blocker issues,-1,True,False
+new_bugs,New Bugs,Reliability,INT,New Bugs,-1,True,False
+new_code_smells,New Code Smells,Maintainability,INT,New Code Smells,-1,True,False
+new_critical_violations,New Critical Issues,Issues,INT,New Critical issues,-1,True,False
+new_info_violations,New Info Issues,Issues,INT,New Info issues,-1,True,False
+new_violations,New Issues,Issues,INT,New issues,-1,True,False
+new_lines,New Lines,Size,INT,New lines,-1,False,False
+new_maintainability_issues,New Maintainability Issues,Maintainability,DATA,New maintainability issues,0,False,False
+new_major_violations,New Major Issues,Issues,INT,New Major issues,-1,True,False
+new_minor_violations,New Minor Issues,Issues,INT,New Minor issues,-1,True,False
+new_reliability_issues,New Reliability Issues,Reliability,DATA,New reliability issues,0,False,False
+new_security_hotspots,New Security Hotspots,SecurityReview,INT,New Security Hotspots,-1,True,False
+new_security_issues,New Security Issues,Security,DATA,New security issues,0,False,False
+new_vulnerabilities,New Vulnerabilities,Security,INT,New Vulnerabilities,-1,True,False
+open_issues,Open Issues,Issues,INT,Open issues,-1,False,False
+quality_profiles,Profiles,General,DATA,Details of quality profiles used during analysis,0,False,True
+projects,Project branches,Size,INT,Number of project branches,-1,False,False
+public_api,Public API,Documentation,INT,Public API,-1,False,True
+public_documented_api_density,Public Documented API (%),Documentation,PERCENT,Public documented classes and functions balanced by ncloc,1,True,True
+public_undocumented_api,Public Undocumented API,Documentation,INT,"Public undocumented classes, functions and variables",-1,True,True
+pull_request_fixed_issues,Pull request fixed issues,Issues,INT,Count of issues that would be fixed by the pull request.,1,False,True
+quality_gate_details,Quality Gate Details,General,DATA,The project detailed status with regard to its quality gate,0,False,False
+alert_status,Quality Gate Status,Releasability,LEVEL,The project status with regard to its quality gate.,1,True,False
+new_reliability_issue_severity,Reliability Issue Severity on New Code,Reliability,INT,Worst severity of new reliability issues,-1,False,False
+reliability_issues,Reliability Issues,Reliability,DATA,Reliability issues,0,False,False
+reliability_rating,Reliability Rating,Reliability,RATING,Reliability rating,-1,True,False
+new_reliability_rating,Reliability Rating on New Code,Reliability,RATING,Reliability rating on new code,-1,True,False
+reliability_remediation_effort,Reliability Remediation Effort,Reliability,WORK_DUR,Reliability Remediation Effort,-1,True,False
+new_reliability_remediation_effort,Reliability Remediation Effort on New Code,Reliability,WORK_DUR,Reliability remediation effort on new code,-1,True,False
+reopened_issues,Reopened Issues,Issues,INT,Reopened issues,-1,True,False
+security_hotspots,Security Hotspots,SecurityReview,INT,Security Hotspots,-1,False,False
+security_hotspots_reviewed,Security Hotspots Reviewed,SecurityReview,PERCENT,Percentage of Security Hotspots Reviewed,1,True,False
+new_security_hotspots_reviewed,Security Hotspots Reviewed on New Code,SecurityReview,PERCENT,Percentage of Security Hotspots Reviewed on New Code,1,True,False
+new_security_issue_severity,Security Issue Severity on New Code,Security,INT,Worst severity of new security issues,-1,False,False
+security_issues,Security Issues,Security,DATA,Security issues,0,False,False
+security_rating,Security Rating,Security,RATING,Security rating,-1,True,False
+new_security_rating,Security Rating on New Code,Security,RATING,Security rating on new code,-1,True,False
+security_remediation_effort,Security Remediation Effort,Security,WORK_DUR,Security remediation effort,-1,True,False
+new_security_remediation_effort,Security Remediation Effort on New Code,Security,WORK_DUR,Security remediation effort on new code,-1,True,False
+security_review_rating,Security Review Rating,SecurityReview,RATING,Security Review Rating,-1,True,False
+new_security_review_rating,Security Review Rating on New Code,SecurityReview,RATING,Security Review Rating on New Code,-1,True,False
+security_hotspots_reviewed_status,Security Review Reviewed Status,SecurityReview,INT,Security Review Reviewed Status,-1,False,True
+new_security_hotspots_reviewed_status,Security Review Reviewed Status on New Code,SecurityReview,INT,Security Review Reviewed Status on New Code,-1,False,True
+security_hotspots_to_review_status,Security Review To Review Status,SecurityReview,INT,Security Review To Review Status,-1,False,True
+new_security_hotspots_to_review_status,Security Review To Review Status on New Code,SecurityReview,INT,Security Review To Review Status on New Code,-1,False,True
+sca_severity_any_issue,Severity of a dependency risk,DependencyRisks,INT,Severity of a dependency risk,-1,False,False
+sca_severity_any_security,Severity of a dependency security risk,DependencyRisks,INT,Severity of a dependency security risk,-1,False,False
+sca_severity_licensing,Severity of a licensing dependency risk,DependencyRisks,INT,Severity of a licensing dependency risk,-1,False,False
+sca_severity_malware,Severity of a malware dependency risk,DependencyRisks,INT,Severity of a malware dependency risk,-1,False,False
+new_sca_severity_any_issue,Severity of a new dependency risk,DependencyRisks,INT,Severity of a new dependency risk,-1,False,False
+new_sca_severity_any_security,Severity of a new dependency security risk,DependencyRisks,INT,Severity of a new dependency security risk,-1,False,False
+new_sca_severity_licensing,Severity of a new licensing dependency risk,DependencyRisks,INT,Severity of a new licensing dependency risk,-1,False,False
+new_sca_severity_malware,Severity of a new malware dependency risk,DependencyRisks,INT,Severity of a new malware dependency risk,-1,False,False
+new_sca_severity_vulnerability,Severity of a new vulnerability dependency risk,DependencyRisks,INT,Severity of a new vulnerability dependency risk,-1,False,False
+sca_severity_vulnerability,Severity of a vulnerability dependency risk,DependencyRisks,INT,Severity of a vulnerability dependency risk,-1,False,False
+skipped_tests,Skipped Unit Tests,Coverage,INT,Number of skipped unit tests,-1,True,False
+statements,Statements,Size,INT,Number of statements,-1,False,False
+sqale_index,Technical Debt,Maintainability,WORK_DUR,Total effort (in minutes) to fix all the issues on the component and therefore to comply to all the requirements.,-1,True,False
+sqale_debt_ratio,Technical Debt Ratio,Maintainability,PERCENT,Ratio of the actual technical debt compared to the estimated cost to develop the whole source code from scratch,-1,True,False
+new_sqale_debt_ratio,Technical Debt Ratio on New Code,Maintainability,PERCENT,Technical Debt Ratio of new/changed code.,-1,True,False
+uncovered_conditions,Uncovered Conditions,Coverage,INT,Uncovered conditions,-1,False,False
+new_uncovered_conditions,Uncovered Conditions on New Code,Coverage,INT,Uncovered conditions on new code,-1,False,False
+uncovered_lines,Uncovered Lines,Coverage,INT,Uncovered lines,-1,False,False
+new_uncovered_lines,Uncovered Lines on New Code,Coverage,INT,Uncovered lines on new code,-1,False,False
+test_execution_time,Unit Test Duration,Coverage,MILLISEC,Execution duration of unit tests,-1,False,False
+test_errors,Unit Test Errors,Coverage,INT,Number of unit test errors,-1,True,False
+test_failures,Unit Test Failures,Coverage,INT,Number of unit test failures,-1,True,False
+test_success_density,Unit Test Success (%),Coverage,PERCENT,Density of successful unit tests,1,True,False
+tests,Unit Tests,Coverage,INT,Number of unit tests,1,False,False
+vulnerabilities,Vulnerabilities,Security,INT,Vulnerabilities,-1,False,False
+new_vulnerabilities_severity,Vulnerabilities Severity on New Code,Security,INT,Worst severity of new vulnerability issues,-1,False,False
+wont_fix_issues,Won't Fix Issues,Issues,INT,Won't fix issues,-1,False,False

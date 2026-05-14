@@ -1,0 +1,8 @@
+directory,key,path,qualifier,ncloc,lines,functions,statements,complexity,cognitive_complexity,coverage,line_coverage,branch_coverage,duplicated_lines_density,bugs,vulnerabilities,security_hotspots,code_smells,violations,sqale_index,reliability_rating,security_rating,sqale_rating
+.devcontainer,Javier-Sinuka_bp7-rs:.devcontainer,.devcontainer,DIR,15,18,,,,,,,,0.0,0,0,1,1,1,5,1.0,1.0,1.0
+.github/workflows,Javier-Sinuka_bp7-rs:.github/workflows,.github/workflows,DIR,158,168,,,,,,,,0.0,0,0,5,0,0,0,1.0,1.0,1.0
+bp7kit,Javier-Sinuka_bp7-rs:examples/bp7kit,examples/bp7kit,DIR,261,360,13,64,17,5,,,,0.0,3,0,2,32,35,211,4.0,1.0,1.0
+examples,Javier-Sinuka_bp7-rs:examples,examples,DIR,279,391,13,75,17,6,,,,0.0,3,0,2,34,37,221,4.0,1.0,1.0
+ffi,Javier-Sinuka_bp7-rs:examples/ffi,examples/ffi,DIR,18,31,0,11,0,1,,,,0.0,0,0,0,2,2,10,1.0,1.0,1.0
+fuzz,Javier-Sinuka_bp7-rs:fuzz,fuzz,DIR,,27,,,,,,,,0.0,0,1,0,0,1,0,1.0,3.0,1.0
+hfuzz-bp7,Javier-Sinuka_bp7-rs:hfuzz-bp7,hfuzz-bp7,DIR,,15,,,,,,,,0.0,0,1,0,0,1,0,1.0,3.0,1.0

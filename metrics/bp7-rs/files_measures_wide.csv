@@ -1,0 +1,15 @@
+file,key,path,qualifier,ncloc,lines,functions,statements,complexity,cognitive_complexity,coverage,line_coverage,branch_coverage,duplicated_lines_density,bugs,vulnerabilities,security_hotspots,code_smells,violations,sqale_index,reliability_rating,security_rating,sqale_rating
+bp7-test.js,Javier-Sinuka_bp7-rs:examples/ffi/bp7-test.js,examples/ffi/bp7-test.js,FIL,18,22,0,11,0,1,,,,0.0,0,0,0,2,2,10,1.0,1.0,1.0
+build.sh,Javier-Sinuka_bp7-rs:examples/ffi/build.sh,examples/ffi/build.sh,FIL,,9,,,,0,,,,0.0,0,0,0,0,0,0,1.0,1.0,1.0
+Cargo.toml,Javier-Sinuka_bp7-rs:Cargo.toml,Cargo.toml,FIL,,64,,,,0,,,,0.0,0,1,0,0,1,0,1.0,3.0,1.0
+Cargo.toml,Javier-Sinuka_bp7-rs:hfuzz-bp7/Cargo.toml,hfuzz-bp7/Cargo.toml,FIL,,12,,,,0,,,,0.0,0,1,0,0,1,0,1.0,3.0,1.0
+Cargo.toml,Javier-Sinuka_bp7-rs:fuzz/Cargo.toml,fuzz/Cargo.toml,FIL,,27,,,,0,,,,0.0,0,1,0,0,1,0,1.0,3.0,1.0
+cd.yml,Javier-Sinuka_bp7-rs:.github/workflows/cd.yml,.github/workflows/cd.yml,FIL,116,119,,,,0,,,,0.0,0,0,4,0,0,0,1.0,1.0,1.0
+ci.yml,Javier-Sinuka_bp7-rs:.github/workflows/ci.yml,.github/workflows/ci.yml,FIL,42,49,,,,0,,,,0.0,0,0,1,0,0,0,1.0,1.0,1.0
+Dockerfile,Javier-Sinuka_bp7-rs:.devcontainer/Dockerfile,.devcontainer/Dockerfile,FIL,15,18,,,,0,,,,0.0,0,0,1,1,1,5,1.0,1.0,1.0
+fuzz.sh,Javier-Sinuka_bp7-rs:hfuzz-bp7/fuzz.sh,hfuzz-bp7/fuzz.sh,FIL,,3,,,,0,,,,0.0,0,0,0,0,0,0,1.0,1.0,1.0
+index.html,Javier-Sinuka_bp7-rs:examples/bp7kit/index.html,examples/bp7kit/index.html,FIL,105,126,,,1,0,,,,0.0,3,0,0,2,5,10,4.0,1.0,1.0
+main.css,Javier-Sinuka_bp7-rs:examples/bp7kit/main.css,examples/bp7kit/main.css,FIL,69,95,,,,0,,,,0.0,0,0,0,1,1,5,1.0,1.0,1.0
+main.js,Javier-Sinuka_bp7-rs:examples/bp7kit/main.js,examples/bp7kit/main.js,FIL,87,128,13,64,16,5,,,,0.0,0,0,2,29,29,196,1.0,1.0,2.0
+pure-min.css,Javier-Sinuka_bp7-rs:examples/bp7kit/pure-min.css,examples/bp7kit/pure-min.css,FIL,,11,,,,0,,,,0.0,0,0,0,0,0,0,1.0,1.0,1.0
+release.sh,Javier-Sinuka_bp7-rs:release.sh,release.sh,FIL,,48,,,,0,,,,0.0,0,0,0,2,2,4,1.0,1.0,1.0

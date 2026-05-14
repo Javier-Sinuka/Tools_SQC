@@ -1,0 +1,964 @@
+{
+  "project": "Javier-Sinuka_BSL",
+  "branch": null,
+  "qualifiers": "DIR",
+  "components": [
+    {
+      "id": "AZ4oZ8yWhzFqlqqrf954",
+      "key": "Javier-Sinuka_BSL:.github/workflows",
+      "name": ".github/workflows",
+      "qualifier": "DIR",
+      "path": ".github/workflows",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "lines",
+          "value": "767"
+        },
+        {
+          "metric": "ncloc",
+          "value": "564"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "4",
+          "bestValue": false
+        },
+        {
+          "metric": "violations",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oZ8yWhzFqlqqrf94r",
+      "key": "Javier-Sinuka_BSL:src/backend",
+      "name": "backend",
+      "qualifier": "DIR",
+      "path": "src/backend",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "42",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "254",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "722"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "4.8",
+          "bestValue": false
+        },
+        {
+          "metric": "functions",
+          "value": "561"
+        },
+        {
+          "metric": "lines",
+          "value": "3743"
+        },
+        {
+          "metric": "ncloc",
+          "value": "2289"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "1",
+          "bestValue": false
+        },
+        {
+          "metric": "statements",
+          "value": "17127"
+        },
+        {
+          "metric": "violations",
+          "value": "42",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "342",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oZ8yWhzFqlqqrf95P",
+      "key": "Javier-Sinuka_BSL:src/crypto",
+      "name": "crypto",
+      "qualifier": "DIR",
+      "path": "src/crypto",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "2",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "47",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "143"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "functions",
+          "value": "90"
+        },
+        {
+          "metric": "lines",
+          "value": "786"
+        },
+        {
+          "metric": "ncloc",
+          "value": "598"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "1865"
+        },
+        {
+          "metric": "violations",
+          "value": "2",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "22",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oZ8yWhzFqlqqrf959",
+      "key": "Javier-Sinuka_BSL:docs/api",
+      "name": "docs/api",
+      "qualifier": "DIR",
+      "path": "docs/api",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "1",
+          "bestValue": false
+        },
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "complexity",
+          "value": "2"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "lines",
+          "value": "147"
+        },
+        {
+          "metric": "ncloc",
+          "value": "63"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "violations",
+          "value": "1",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "3.0",
+          "bestValue": false
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oZ8yWhzFqlqqrf95V",
+      "key": "Javier-Sinuka_BSL:mock-bpa-test/helpers",
+      "name": "helpers",
+      "qualifier": "DIR",
+      "path": "mock-bpa-test/helpers",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "22",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "30"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "functions",
+          "value": "16"
+        },
+        {
+          "metric": "lines",
+          "value": "282"
+        },
+        {
+          "metric": "ncloc",
+          "value": "147"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "131"
+        },
+        {
+          "metric": "violations",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oZ8yWhzFqlqqrf95c",
+      "key": "Javier-Sinuka_BSL:mock-bpa-test",
+      "name": "mock-bpa-test",
+      "qualifier": "DIR",
+      "path": "mock-bpa-test",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "19",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "110",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "112"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "20.9",
+          "bestValue": false
+        },
+        {
+          "metric": "functions",
+          "value": "60"
+        },
+        {
+          "metric": "lines",
+          "value": "1844"
+        },
+        {
+          "metric": "ncloc",
+          "value": "1177"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "507"
+        },
+        {
+          "metric": "violations",
+          "value": "19",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "199",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oZ8yWhzFqlqqrf95L",
+      "key": "Javier-Sinuka_BSL:src/mock_bpa",
+      "name": "mock_bpa",
+      "qualifier": "DIR",
+      "path": "src/mock_bpa",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "1",
+          "bestValue": false
+        },
+        {
+          "metric": "code_smells",
+          "value": "60",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "592",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "857"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.4",
+          "bestValue": false
+        },
+        {
+          "metric": "functions",
+          "value": "433"
+        },
+        {
+          "metric": "lines",
+          "value": "5421"
+        },
+        {
+          "metric": "ncloc",
+          "value": "3564"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "2",
+          "bestValue": false
+        },
+        {
+          "metric": "statements",
+          "value": "15876"
+        },
+        {
+          "metric": "violations",
+          "value": "61",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "3.0",
+          "bestValue": false
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "609",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oZ8yWhzFqlqqrf94y",
+      "key": "Javier-Sinuka_BSL:src/policy_provider",
+      "name": "policy_provider",
+      "qualifier": "DIR",
+      "path": "src/policy_provider",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "17",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "292",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "305"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "functions",
+          "value": "152"
+        },
+        {
+          "metric": "lines",
+          "value": "1729"
+        },
+        {
+          "metric": "ncloc",
+          "value": "1190"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "4561"
+        },
+        {
+          "metric": "violations",
+          "value": "17",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "322",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oZ8yWhzFqlqqrf96D",
+      "key": "Javier-Sinuka_BSL:resources",
+      "name": "resources",
+      "qualifier": "DIR",
+      "path": "resources",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "10",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "lines",
+          "value": "297"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "violations",
+          "value": "10",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "23",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oZ8yWhzFqlqqrf94S",
+      "key": "Javier-Sinuka_BSL:src/security_context",
+      "name": "security_context",
+      "qualifier": "DIR",
+      "path": "src/security_context",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "16",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "213",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "158"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "functions",
+          "value": "16"
+        },
+        {
+          "metric": "lines",
+          "value": "1644"
+        },
+        {
+          "metric": "ncloc",
+          "value": "1186"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "1034"
+        },
+        {
+          "metric": "violations",
+          "value": "16",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "105",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oZ8yWhzFqlqqrf95R",
+      "key": "Javier-Sinuka_BSL:src",
+      "name": "src",
+      "qualifier": "DIR",
+      "path": "src",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "3",
+          "bestValue": false
+        },
+        {
+          "metric": "code_smells",
+          "value": "181",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "1415",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "2210"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "1.3",
+          "bestValue": false
+        },
+        {
+          "metric": "functions",
+          "value": "1262"
+        },
+        {
+          "metric": "lines",
+          "value": "15947"
+        },
+        {
+          "metric": "ncloc",
+          "value": "9617"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "3",
+          "bestValue": false
+        },
+        {
+          "metric": "statements",
+          "value": "40639"
+        },
+        {
+          "metric": "violations",
+          "value": "184",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "3.0",
+          "bestValue": false
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "1745",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oZ8yWhzFqlqqrf95w",
+      "key": "Javier-Sinuka_BSL:test",
+      "name": "test",
+      "qualifier": "DIR",
+      "path": "test",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "2",
+          "bestValue": false
+        },
+        {
+          "metric": "code_smells",
+          "value": "104",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "258",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "324"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "5.9",
+          "bestValue": false
+        },
+        {
+          "metric": "functions",
+          "value": "157"
+        },
+        {
+          "metric": "lines",
+          "value": "6311"
+        },
+        {
+          "metric": "ncloc",
+          "value": "4587"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "2",
+          "bestValue": false
+        },
+        {
+          "metric": "statements",
+          "value": "2844"
+        },
+        {
+          "metric": "violations",
+          "value": "108",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "2",
+          "bestValue": false
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "3.0",
+          "bestValue": false
+        },
+        {
+          "metric": "security_rating",
+          "value": "4.0",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_index",
+          "value": "677",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    }
+  ]
+}

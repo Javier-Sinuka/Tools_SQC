@@ -1,0 +1,14 @@
+project,branch,metric,date,value
+Javier-Sinuka_bplib,,bugs,2026-05-14T21:23:58+0000,10
+Javier-Sinuka_bplib,,vulnerabilities,2026-05-14T21:23:58+0000,9
+Javier-Sinuka_bplib,,security_hotspots,2026-05-14T21:23:58+0000,33
+Javier-Sinuka_bplib,,code_smells,2026-05-14T21:23:58+0000,637
+Javier-Sinuka_bplib,,coverage,2026-05-14T21:23:58+0000,
+Javier-Sinuka_bplib,,line_coverage,2026-05-14T21:23:58+0000,
+Javier-Sinuka_bplib,,branch_coverage,2026-05-14T21:23:58+0000,
+Javier-Sinuka_bplib,,duplicated_lines_density,2026-05-14T21:23:58+0000,2.1
+Javier-Sinuka_bplib,,ncloc,2026-05-14T21:23:58+0000,29261
+Javier-Sinuka_bplib,,complexity,2026-05-14T21:23:58+0000,3360
+Javier-Sinuka_bplib,,cognitive_complexity,2026-05-14T21:23:58+0000,2616
+Javier-Sinuka_bplib,,sqale_index,2026-05-14T21:23:58+0000,3294
+Javier-Sinuka_bplib,,violations,2026-05-14T21:23:58+0000,656

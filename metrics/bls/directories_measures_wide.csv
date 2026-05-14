@@ -1,0 +1,13 @@
+directory,key,path,qualifier,ncloc,lines,functions,statements,complexity,cognitive_complexity,coverage,line_coverage,branch_coverage,duplicated_lines_density,bugs,vulnerabilities,security_hotspots,code_smells,violations,sqale_index,reliability_rating,security_rating,sqale_rating
+.github/workflows,Javier-Sinuka_BSL:.github/workflows,.github/workflows,DIR,564,767,,,,,,,,0.0,0,0,4,0,0,0,1.0,1.0,1.0
+backend,Javier-Sinuka_BSL:src/backend,src/backend,DIR,2289,3743,561,17127,722,254,,,,4.8,0,0,1,42,42,342,1.0,1.0,1.0
+crypto,Javier-Sinuka_BSL:src/crypto,src/crypto,DIR,598,786,90,1865,143,47,,,,0.0,0,0,0,2,2,22,1.0,1.0,1.0
+docs/api,Javier-Sinuka_BSL:docs/api,docs/api,DIR,63,147,,,2,,,,,0.0,1,0,0,0,1,0,3.0,1.0,1.0
+helpers,Javier-Sinuka_BSL:mock-bpa-test/helpers,mock-bpa-test/helpers,DIR,147,282,16,131,30,22,,,,0.0,0,0,0,0,0,0,1.0,1.0,1.0
+mock-bpa-test,Javier-Sinuka_BSL:mock-bpa-test,mock-bpa-test,DIR,1177,1844,60,507,112,110,,,,20.9,0,0,0,19,19,199,1.0,1.0,1.0
+mock_bpa,Javier-Sinuka_BSL:src/mock_bpa,src/mock_bpa,DIR,3564,5421,433,15876,857,592,,,,0.4,1,0,2,60,61,609,3.0,1.0,1.0
+policy_provider,Javier-Sinuka_BSL:src/policy_provider,src/policy_provider,DIR,1190,1729,152,4561,305,292,,,,0.0,0,0,0,17,17,322,1.0,1.0,1.0
+resources,Javier-Sinuka_BSL:resources,resources,DIR,,297,,,,,,,,0.0,0,0,0,10,10,23,1.0,1.0,1.0
+security_context,Javier-Sinuka_BSL:src/security_context,src/security_context,DIR,1186,1644,16,1034,158,213,,,,0.0,0,0,0,16,16,105,1.0,1.0,1.0
+src,Javier-Sinuka_BSL:src,src,DIR,9617,15947,1262,40639,2210,1415,,,,1.3,3,0,3,181,184,1745,3.0,1.0,1.0
+test,Javier-Sinuka_BSL:test,test,DIR,4587,6311,157,2844,324,258,,,,5.9,2,2,2,104,108,677,3.0,4.0,1.0

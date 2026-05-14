@@ -1,0 +1,3315 @@
+{
+  "project": "Javier-Sinuka_bp",
+  "branch": null,
+  "qualifiers": "DIR",
+  "components": [
+    {
+      "id": "AZ4oYHVSRucw6R5zni6Z",
+      "key": "Javier-Sinuka_bp:.github",
+      "name": ".github",
+      "qualifier": "DIR",
+      "path": ".github",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "lines",
+          "value": "320"
+        },
+        {
+          "metric": "ncloc",
+          "value": "259"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "1",
+          "bestValue": false
+        },
+        {
+          "metric": "violations",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni6Y",
+      "key": "Javier-Sinuka_bp:.github/actions/setup-cfs",
+      "name": "actions/setup-cfs",
+      "qualifier": "DIR",
+      "path": ".github/actions/setup-cfs",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "lines",
+          "value": "25"
+        },
+        {
+          "metric": "ncloc",
+          "value": "22"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "violations",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni37",
+      "key": "Javier-Sinuka_bp:cosmos/targets/DTNFSW/procedures/integration_test_groups/application_directives",
+      "name": "application_directives",
+      "qualifier": "DIR",
+      "path": "cosmos/targets/DTNFSW/procedures/integration_test_groups/application_directives",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "66",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "5",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "10"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "functions",
+          "value": "7"
+        },
+        {
+          "metric": "lines",
+          "value": "704"
+        },
+        {
+          "metric": "ncloc",
+          "value": "187"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "164"
+        },
+        {
+          "metric": "violations",
+          "value": "66",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "100",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni5F",
+      "key": "Javier-Sinuka_bp:cosmos/targets/DTNFSW/procedures/build_tests",
+      "name": "build_tests",
+      "qualifier": "DIR",
+      "path": "cosmos/targets/DTNFSW/procedures/build_tests",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "5",
+          "bestValue": false
+        },
+        {
+          "metric": "code_smells",
+          "value": "337",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "761",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "550"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "4.8",
+          "bestValue": false
+        },
+        {
+          "metric": "functions",
+          "value": "60"
+        },
+        {
+          "metric": "lines",
+          "value": "7921"
+        },
+        {
+          "metric": "ncloc",
+          "value": "5468"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "3763"
+        },
+        {
+          "metric": "violations",
+          "value": "342",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "5.0",
+          "bestValue": false
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "1875",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni3q",
+      "key": "Javier-Sinuka_bp:config",
+      "name": "config",
+      "qualifier": "DIR",
+      "path": "config",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "lines",
+          "value": "1414"
+        },
+        {
+          "metric": "ncloc",
+          "value": "443"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "violations",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni6q",
+      "key": "Javier-Sinuka_bp:dtn_defs/config",
+      "name": "config",
+      "qualifier": "DIR",
+      "path": "dtn_defs/config",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "lines",
+          "value": "100"
+        },
+        {
+          "metric": "ncloc",
+          "value": "17"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "violations",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni4L",
+      "key": "Javier-Sinuka_bp:cosmos/targets/DTNFSW/procedures/integration_test_groups/contact_directives",
+      "name": "contact_directives",
+      "qualifier": "DIR",
+      "path": "cosmos/targets/DTNFSW/procedures/integration_test_groups/contact_directives",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "91",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "33",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "34"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "20.6",
+          "bestValue": false
+        },
+        {
+          "metric": "functions",
+          "value": "20"
+        },
+        {
+          "metric": "lines",
+          "value": "3612"
+        },
+        {
+          "metric": "ncloc",
+          "value": "1051"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "641"
+        },
+        {
+          "metric": "violations",
+          "value": "91",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "213",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni6R",
+      "key": "Javier-Sinuka_bp:cosmos/targets",
+      "name": "cosmos/targets",
+      "qualifier": "DIR",
+      "path": "cosmos/targets",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "5",
+          "bestValue": false
+        },
+        {
+          "metric": "code_smells",
+          "value": "785",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "1021",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "960"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "11.9",
+          "bestValue": false
+        },
+        {
+          "metric": "functions",
+          "value": "270"
+        },
+        {
+          "metric": "lines",
+          "value": "24962"
+        },
+        {
+          "metric": "ncloc",
+          "value": "13495"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "9923"
+        },
+        {
+          "metric": "violations",
+          "value": "790",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "5.0",
+          "bestValue": false
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "3153",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni4k",
+      "key": "Javier-Sinuka_bp:cosmos/targets/DTNFSW/procedures/integration_test_groups/counter_directives",
+      "name": "counter_directives",
+      "qualifier": "DIR",
+      "path": "cosmos/targets/DTNFSW/procedures/integration_test_groups/counter_directives",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "28",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "complexity",
+          "value": "15"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "functions",
+          "value": "15"
+        },
+        {
+          "metric": "lines",
+          "value": "246"
+        },
+        {
+          "metric": "ncloc",
+          "value": "79"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "99"
+        },
+        {
+          "metric": "violations",
+          "value": "28",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "28",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni66",
+      "key": "Javier-Sinuka_bp:dtn_defs/cpu1/tables",
+      "name": "cpu1/tables",
+      "qualifier": "DIR",
+      "path": "dtn_defs/cpu1/tables",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "complexity",
+          "value": "0"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "51.9",
+          "bestValue": false
+        },
+        {
+          "metric": "functions",
+          "value": "0"
+        },
+        {
+          "metric": "lines",
+          "value": "486"
+        },
+        {
+          "metric": "ncloc",
+          "value": "319"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "0"
+        },
+        {
+          "metric": "violations",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni6n",
+      "key": "Javier-Sinuka_bp:dtn_defs/cpu2/tables",
+      "name": "cpu2/tables",
+      "qualifier": "DIR",
+      "path": "dtn_defs/cpu2/tables",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "complexity",
+          "value": "0"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "28.2",
+          "bestValue": false
+        },
+        {
+          "metric": "functions",
+          "value": "0"
+        },
+        {
+          "metric": "lines",
+          "value": "475"
+        },
+        {
+          "metric": "ncloc",
+          "value": "308"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "0"
+        },
+        {
+          "metric": "violations",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni6v",
+      "key": "Javier-Sinuka_bp:dtn_defs/cpu3/tables",
+      "name": "cpu3/tables",
+      "qualifier": "DIR",
+      "path": "dtn_defs/cpu3/tables",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "complexity",
+          "value": "0"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "60.3",
+          "bestValue": false
+        },
+        {
+          "metric": "functions",
+          "value": "0"
+        },
+        {
+          "metric": "lines",
+          "value": "63"
+        },
+        {
+          "metric": "ncloc",
+          "value": "41"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "0"
+        },
+        {
+          "metric": "violations",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni6z",
+      "key": "Javier-Sinuka_bp:dtn_defs/cpu4/tables",
+      "name": "cpu4/tables",
+      "qualifier": "DIR",
+      "path": "dtn_defs/cpu4/tables",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "complexity",
+          "value": "0"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "60.3",
+          "bestValue": false
+        },
+        {
+          "metric": "functions",
+          "value": "0"
+        },
+        {
+          "metric": "lines",
+          "value": "63"
+        },
+        {
+          "metric": "ncloc",
+          "value": "41"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "0"
+        },
+        {
+          "metric": "violations",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni6h",
+      "key": "Javier-Sinuka_bp:dtn_defs/cpu5/tables",
+      "name": "cpu5/tables",
+      "qualifier": "DIR",
+      "path": "dtn_defs/cpu5/tables",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "complexity",
+          "value": "0"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "60.3",
+          "bestValue": false
+        },
+        {
+          "metric": "functions",
+          "value": "0"
+        },
+        {
+          "metric": "lines",
+          "value": "63"
+        },
+        {
+          "metric": "ncloc",
+          "value": "41"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "0"
+        },
+        {
+          "metric": "violations",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni6s",
+      "key": "Javier-Sinuka_bp:dtn_defs/cpu6/tables",
+      "name": "cpu6/tables",
+      "qualifier": "DIR",
+      "path": "dtn_defs/cpu6/tables",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "complexity",
+          "value": "0"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "60.3",
+          "bestValue": false
+        },
+        {
+          "metric": "functions",
+          "value": "0"
+        },
+        {
+          "metric": "lines",
+          "value": "63"
+        },
+        {
+          "metric": "ncloc",
+          "value": "41"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "0"
+        },
+        {
+          "metric": "violations",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni67",
+      "key": "Javier-Sinuka_bp:dtn_defs",
+      "name": "dtn_defs",
+      "qualifier": "DIR",
+      "path": "dtn_defs",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "2",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "complexity",
+          "value": "0"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "11.1",
+          "bestValue": false
+        },
+        {
+          "metric": "functions",
+          "value": "0"
+        },
+        {
+          "metric": "lines",
+          "value": "4841"
+        },
+        {
+          "metric": "ncloc",
+          "value": "1692"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "0"
+        },
+        {
+          "metric": "violations",
+          "value": "2",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "5",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni5z",
+      "key": "Javier-Sinuka_bp:cosmos/targets/DTNFSW",
+      "name": "DTNFSW",
+      "qualifier": "DIR",
+      "path": "cosmos/targets/DTNFSW",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "5",
+          "bestValue": false
+        },
+        {
+          "metric": "code_smells",
+          "value": "704",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "914",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "861"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "6.3",
+          "bestValue": false
+        },
+        {
+          "metric": "functions",
+          "value": "261"
+        },
+        {
+          "metric": "lines",
+          "value": "18575"
+        },
+        {
+          "metric": "ncloc",
+          "value": "9348"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "6377"
+        },
+        {
+          "metric": "violations",
+          "value": "709",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "5.0",
+          "bestValue": false
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "2592",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVTRucw6R5zni8g",
+      "key": "Javier-Sinuka_bp:eds",
+      "name": "eds",
+      "qualifier": "DIR",
+      "path": "eds",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "lines",
+          "value": "850"
+        },
+        {
+          "metric": "ncloc",
+          "value": "602"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "violations",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni6f",
+      "key": "Javier-Sinuka_bp:dtn_defs/eds",
+      "name": "eds",
+      "qualifier": "DIR",
+      "path": "dtn_defs/eds",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "2",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "lines",
+          "value": "804"
+        },
+        {
+          "metric": "ncloc",
+          "value": "534"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "violations",
+          "value": "2",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "5",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni6Q",
+      "key": "Javier-Sinuka_bp:cosmos/targets/FLEET",
+      "name": "FLEET",
+      "qualifier": "DIR",
+      "path": "cosmos/targets/FLEET",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "81",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "107",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "99"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "28.3",
+          "bestValue": false
+        },
+        {
+          "metric": "functions",
+          "value": "9"
+        },
+        {
+          "metric": "lines",
+          "value": "6387"
+        },
+        {
+          "metric": "ncloc",
+          "value": "4147"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "3546"
+        },
+        {
+          "metric": "violations",
+          "value": "81",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "561",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVTRucw6R5zni7z",
+      "key": "Javier-Sinuka_bp:fsw",
+      "name": "fsw",
+      "qualifier": "DIR",
+      "path": "fsw",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "13",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "387",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "463"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "8.9",
+          "bestValue": false
+        },
+        {
+          "metric": "functions",
+          "value": "91"
+        },
+        {
+          "metric": "lines",
+          "value": "8143"
+        },
+        {
+          "metric": "ncloc",
+          "value": "4062"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "1",
+          "bestValue": false
+        },
+        {
+          "metric": "statements",
+          "value": "1330"
+        },
+        {
+          "metric": "violations",
+          "value": "13",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "189",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni7b",
+      "key": "Javier-Sinuka_bp:fsw/fwp",
+      "name": "fwp",
+      "qualifier": "DIR",
+      "path": "fsw/fwp",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "5",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "171",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "227"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "functions",
+          "value": "47"
+        },
+        {
+          "metric": "lines",
+          "value": "2716"
+        },
+        {
+          "metric": "ncloc",
+          "value": "1183"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "595"
+        },
+        {
+          "metric": "violations",
+          "value": "5",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "115",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni7y",
+      "key": "Javier-Sinuka_bp:fsw/inc",
+      "name": "inc",
+      "qualifier": "DIR",
+      "path": "fsw/inc",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "lines",
+          "value": "182"
+        },
+        {
+          "metric": "ncloc",
+          "value": "103"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "violations",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni4t",
+      "key": "Javier-Sinuka_bp:cosmos/targets/DTNFSW/procedures/integration_test_groups",
+      "name": "integration_test_groups",
+      "qualifier": "DIR",
+      "path": "cosmos/targets/DTNFSW/procedures/integration_test_groups",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "288",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "39",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "150"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "11.5",
+          "bestValue": false
+        },
+        {
+          "metric": "functions",
+          "value": "132"
+        },
+        {
+          "metric": "lines",
+          "value": "6440"
+        },
+        {
+          "metric": "ncloc",
+          "value": "1689"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "1395"
+        },
+        {
+          "metric": "violations",
+          "value": "288",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "444",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni5V",
+      "key": "Javier-Sinuka_bp:cosmos/targets/DTNFSW/procedures/integration_test_utilities",
+      "name": "integration_test_utilities",
+      "qualifier": "DIR",
+      "path": "cosmos/targets/DTNFSW/procedures/integration_test_utilities",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "complexity",
+          "value": "1"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "functions",
+          "value": "1"
+        },
+        {
+          "metric": "lines",
+          "value": "16"
+        },
+        {
+          "metric": "ncloc",
+          "value": "4"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "5"
+        },
+        {
+          "metric": "violations",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni5y",
+      "key": "Javier-Sinuka_bp:cosmos/targets/DTNFSW/lib",
+      "name": "lib",
+      "qualifier": "DIR",
+      "path": "cosmos/targets/DTNFSW/lib",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "26",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "54",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "86"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "functions",
+          "value": "42"
+        },
+        {
+          "metric": "lines",
+          "value": "1378"
+        },
+        {
+          "metric": "ncloc",
+          "value": "948"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "400"
+        },
+        {
+          "metric": "violations",
+          "value": "26",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "87",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni6P",
+      "key": "Javier-Sinuka_bp:cosmos/targets/FLEET/lib",
+      "name": "lib",
+      "qualifier": "DIR",
+      "path": "cosmos/targets/FLEET/lib",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "2",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "complexity",
+          "value": "1"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "functions",
+          "value": "1"
+        },
+        {
+          "metric": "lines",
+          "value": "19"
+        },
+        {
+          "metric": "ncloc",
+          "value": "5"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "5"
+        },
+        {
+          "metric": "violations",
+          "value": "2",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "10",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "2.0",
+          "bestValue": false
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni4p",
+      "key": "Javier-Sinuka_bp:cosmos/targets/DTNFSW/procedures/integration_test_groups/mib_directives",
+      "name": "mib_directives",
+      "qualifier": "DIR",
+      "path": "cosmos/targets/DTNFSW/procedures/integration_test_groups/mib_directives",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "8",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "complexity",
+          "value": "6"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "functions",
+          "value": "6"
+        },
+        {
+          "metric": "lines",
+          "value": "136"
+        },
+        {
+          "metric": "ncloc",
+          "value": "24"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "32"
+        },
+        {
+          "metric": "violations",
+          "value": "8",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "8",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni4W",
+      "key": "Javier-Sinuka_bp:cosmos/targets/DTNFSW/procedures/integration_test_groups/policy_directives",
+      "name": "policy_directives",
+      "qualifier": "DIR",
+      "path": "cosmos/targets/DTNFSW/procedures/integration_test_groups/policy_directives",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "40",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "complexity",
+          "value": "30"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "functions",
+          "value": "30"
+        },
+        {
+          "metric": "lines",
+          "value": "420"
+        },
+        {
+          "metric": "ncloc",
+          "value": "120"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "160"
+        },
+        {
+          "metric": "violations",
+          "value": "40",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "40",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni5j",
+      "key": "Javier-Sinuka_bp:cosmos/targets/DTNFSW/procedures",
+      "name": "procedures",
+      "qualifier": "DIR",
+      "path": "cosmos/targets/DTNFSW/procedures",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "5",
+          "bestValue": false
+        },
+        {
+          "metric": "code_smells",
+          "value": "678",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "860",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "775"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "6.8",
+          "bestValue": false
+        },
+        {
+          "metric": "functions",
+          "value": "219"
+        },
+        {
+          "metric": "lines",
+          "value": "17197"
+        },
+        {
+          "metric": "ncloc",
+          "value": "8400"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "5977"
+        },
+        {
+          "metric": "violations",
+          "value": "683",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "5.0",
+          "bestValue": false
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "2505",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni6M",
+      "key": "Javier-Sinuka_bp:cosmos/targets/FLEET/procedures",
+      "name": "procedures",
+      "qualifier": "DIR",
+      "path": "cosmos/targets/FLEET/procedures",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "79",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "107",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "98"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "28.4",
+          "bestValue": false
+        },
+        {
+          "metric": "functions",
+          "value": "8"
+        },
+        {
+          "metric": "lines",
+          "value": "6368"
+        },
+        {
+          "metric": "ncloc",
+          "value": "4142"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "3541"
+        },
+        {
+          "metric": "violations",
+          "value": "79",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "551",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVTRucw6R5zni8i",
+      "key": "Javier-Sinuka_bp:psp_mod/udpsock_intf",
+      "name": "psp_mod/udpsock_intf",
+      "qualifier": "DIR",
+      "path": "psp_mod/udpsock_intf",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "3",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "61",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "46"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "functions",
+          "value": "7"
+        },
+        {
+          "metric": "lines",
+          "value": "482"
+        },
+        {
+          "metric": "ncloc",
+          "value": "302"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "1",
+          "bestValue": false
+        },
+        {
+          "metric": "statements",
+          "value": "131"
+        },
+        {
+          "metric": "violations",
+          "value": "3",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "34",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni31",
+      "key": "Javier-Sinuka_bp:cosmos/targets/DTNFSW/procedures/integration_test_groups/routine_directives",
+      "name": "routine_directives",
+      "qualifier": "DIR",
+      "path": "cosmos/targets/DTNFSW/procedures/integration_test_groups/routine_directives",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "18",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "complexity",
+          "value": "27"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "functions",
+          "value": "27"
+        },
+        {
+          "metric": "lines",
+          "value": "435"
+        },
+        {
+          "metric": "ncloc",
+          "value": "99"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "135"
+        },
+        {
+          "metric": "violations",
+          "value": "18",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "18",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni7v",
+      "key": "Javier-Sinuka_bp:fsw/src",
+      "name": "src",
+      "qualifier": "DIR",
+      "path": "fsw/src",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "4",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "216",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "236"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "functions",
+          "value": "44"
+        },
+        {
+          "metric": "lines",
+          "value": "3861"
+        },
+        {
+          "metric": "ncloc",
+          "value": "1882"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "1",
+          "bestValue": false
+        },
+        {
+          "metric": "statements",
+          "value": "735"
+        },
+        {
+          "metric": "violations",
+          "value": "4",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "54",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni4e",
+      "key": "Javier-Sinuka_bp:cosmos/targets/DTNFSW/procedures/integration_test_groups/storage_directives",
+      "name": "storage_directives",
+      "qualifier": "DIR",
+      "path": "cosmos/targets/DTNFSW/procedures/integration_test_groups/storage_directives",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "28",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "complexity",
+          "value": "21"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "functions",
+          "value": "21"
+        },
+        {
+          "metric": "lines",
+          "value": "294"
+        },
+        {
+          "metric": "ncloc",
+          "value": "84"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "112"
+        },
+        {
+          "metric": "violations",
+          "value": "28",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "28",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVTRucw6R5zni8K",
+      "key": "Javier-Sinuka_bp:unit-test/stubs",
+      "name": "stubs",
+      "qualifier": "DIR",
+      "path": "unit-test/stubs",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "complexity",
+          "value": "136"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "functions",
+          "value": "136"
+        },
+        {
+          "metric": "lines",
+          "value": "2452"
+        },
+        {
+          "metric": "ncloc",
+          "value": "853"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "395"
+        },
+        {
+          "metric": "violations",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni6c",
+      "key": "Javier-Sinuka_bp:dtn_defs/tables",
+      "name": "tables",
+      "qualifier": "DIR",
+      "path": "dtn_defs/tables",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "complexity",
+          "value": "0"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "functions",
+          "value": "0"
+        },
+        {
+          "metric": "lines",
+          "value": "176"
+        },
+        {
+          "metric": "ncloc",
+          "value": "90"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "0"
+        },
+        {
+          "metric": "violations",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni7I",
+      "key": "Javier-Sinuka_bp:fsw/tables",
+      "name": "tables",
+      "qualifier": "DIR",
+      "path": "fsw/tables",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "4",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "complexity",
+          "value": "0"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "52.4",
+          "bestValue": false
+        },
+        {
+          "metric": "functions",
+          "value": "0"
+        },
+        {
+          "metric": "lines",
+          "value": "1384"
+        },
+        {
+          "metric": "ncloc",
+          "value": "894"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "0"
+        },
+        {
+          "metric": "violations",
+          "value": "4",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "20",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVTRucw6R5zni8e",
+      "key": "Javier-Sinuka_bp:unit-test",
+      "name": "unit-test",
+      "qualifier": "DIR",
+      "path": "unit-test",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "8",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "22",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "592"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.2",
+          "bestValue": false
+        },
+        {
+          "metric": "functions",
+          "value": "573"
+        },
+        {
+          "metric": "lines",
+          "value": "10597"
+        },
+        {
+          "metric": "ncloc",
+          "value": "6028"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "13",
+          "bestValue": false
+        },
+        {
+          "metric": "statements",
+          "value": "3912"
+        },
+        {
+          "metric": "violations",
+          "value": "8",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "40",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVTRucw6R5zni8N",
+      "key": "Javier-Sinuka_bp:unit-test/utilities",
+      "name": "utilities",
+      "qualifier": "DIR",
+      "path": "unit-test/utilities",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "13",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "22"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "6.1",
+          "bestValue": false
+        },
+        {
+          "metric": "functions",
+          "value": "12"
+        },
+        {
+          "metric": "lines",
+          "value": "424"
+        },
+        {
+          "metric": "ncloc",
+          "value": "261"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "1",
+          "bestValue": false
+        },
+        {
+          "metric": "statements",
+          "value": "116"
+        },
+        {
+          "metric": "violations",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4oYHVSRucw6R5zni6W",
+      "key": "Javier-Sinuka_bp:.github/workflows",
+      "name": "workflows",
+      "qualifier": "DIR",
+      "path": ".github/workflows",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "lines",
+          "value": "295"
+        },
+        {
+          "metric": "ncloc",
+          "value": "237"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "1",
+          "bestValue": false
+        },
+        {
+          "metric": "violations",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    }
+  ]
+}

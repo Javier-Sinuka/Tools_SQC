@@ -1,0 +1,213 @@
+.autopagebreak maxdepth:{2}
+.doctype {paged}
+.tableofcontents
+
+# Tablas de explicación de métricas SonarQube Cloud
+
+## Reliability
+
+Reliability mide la probabilidad de que el software tenga errores funcionales o fallos en ejecución. En SonarQube, los problemas de reliability se reportan como Bugs. Un bug en SonarQube no significa que un test haya fallado, sino que el analizador estático encontró un patrón de código que probablemente cause un comportamiento incorrecto.
+
+| Métrica | Key | Qué implica |
+|---|---|---|
+| Bugs | `bugs` | Cantidad total de issues que afectan la confiabilidad. Son posibles errores funcionales detectados por análisis estático. |
+| Bugs on new code | `new_bugs` | Bugs introducidos por código nuevo o modificado. Es clave para revisar PRs o cambios recientes. |
+| Reliability rating | `reliability_rating` | Calificación A-E de confiabilidad. A significa 0 bugs; B implica al menos un bug minor; C al menos uno major; D al menos uno critical; E al menos uno blocker. |
+| Reliability rating on new code | `new_reliability_rating` | Igual que la anterior, pero solo sobre código nuevo. |
+| Reliability remediation effort | `reliability_remediation_effort` | Esfuerzo estimado para corregir todos los bugs. Se calcula a partir del esfuerzo asignado a las reglas que generaron esos issues. |
+| Reliability remediation effort on new code | `new_reliability_remediation_effort` | Esfuerzo estimado para corregir bugs introducidos en código nuevo. |
+
+Para tu caso, si ION-DTN tiene muchos bugs, no significa necesariamente que el programa no compile o que los tests fallen; significa que Sonar encontró patrones con riesgo de fallo. Conviene mirar `issues.csv` y filtrar por `softwareQuality=RELIABILITY` o por tipo `BUG`.
+
+## Security
+
+Security mide problemas que pueden afectar la seguridad del software: vulnerabilidades reales o altamente probables, por ejemplo uso inseguro de datos externos, inyección, manejo inseguro de memoria, exposición de secretos o APIs peligrosas, según el lenguaje y las reglas activas.
+
+| Métrica | Key | Qué implica |
+|---|---|---|
+| Vulnerabilities | `vulnerabilities` | Cantidad total de vulnerabilidades detectadas. Son issues de seguridad que deberían corregirse. |
+| Vulnerabilities on new code | `new_vulnerabilities` | Vulnerabilidades introducidas por código nuevo. Muy importante para PRs y ramas recientes. |
+| Security rating | `security_rating` | Calificación A-E basada en vulnerabilidades. A significa 0 vulnerabilidades; B al menos una minor; C al menos una major; D al menos una critical; E al menos una blocker. |
+| Security rating on new code | `new_security_rating` | Rating de seguridad considerando solo código nuevo. |
+| Security remediation effort | `security_remediation_effort` | Esfuerzo estimado para corregir todas las vulnerabilidades. |
+| Security remediation effort on new code | `new_security_remediation_effort` | Esfuerzo estimado para corregir vulnerabilidades nuevas. |
+
+Diferencia importante: Security apunta a vulnerabilidades que Sonar considera problemas que deben corregirse; Security Review, en cambio, apunta a zonas sensibles que requieren revisión humana.
+
+## Security Review
+
+Security Review está centrado en Security Hotspots. Un hotspot no es automáticamente una vulnerabilidad: es una zona de código sensible que el desarrollador debe revisar. Puede terminar marcado como seguro, reconocido, corregido o pendiente.
+
+| Métrica | Key | Qué implica |
+|---|---|---|
+| Security hotspots | `security_hotspots` | Cantidad total de zonas sensibles de seguridad que requieren revisión manual. |
+| Security hotspots on new code | `new_security_hotspots` | Hotspots introducidos en código nuevo. |
+| Security hotspots reviewed | `security_hotspots_reviewed` | Porcentaje de hotspots revisados respecto del total. |
+| New security hotspots reviewed | `new_security_hotspots_reviewed` | Porcentaje de hotspots revisados en código nuevo. |
+| Security review rating | `security_review_rating` | Calificación A-E basada en el porcentaje de hotspots revisados. A es >=80%; B >=70% y <80%; C >=50% y <70%; D >=30% y <50%; E <30%. |
+| Security review rating on new code | `new_security_review_rating` | Rating de revisión de seguridad solo para código nuevo. |
+
+Para ION-DTN, esta categoría es útil porque protocolos de red, criptografía, buffers y parsing suelen generar hotspots que requieren revisión contextual.
+
+## Maintainability
+
+Maintainability mide qué tan fácil es mantener, modificar y entender el código. Los problemas de mantenibilidad se reportan como Code Smells. No necesariamente son bugs, pero sí aumentan deuda técnica: funciones demasiado complejas, código duplicado, estructuras difíciles de leer, convenciones inconsistentes, etc.
+
+| Métrica | Key | Qué implica |
+|---|---|---|
+| Code smells | `code_smells` | Cantidad total de issues de mantenibilidad. |
+| Code smells on new code | `new_code_smells` | Code smells introducidos por código nuevo. |
+| Technical debt | `sqale_index` | Esfuerzo estimado para corregir todos los code smells. |
+| Technical debt on new code | `new_technical_debt` | Esfuerzo estimado para corregir code smells nuevos. |
+| Technical debt ratio | `sqale_debt_ratio` | Relación entre el costo estimado de corregir la deuda y el costo estimado de desarrollar el código. |
+| Technical debt ratio on new code | `new_sqale_debt_ratio` | Lo mismo, pero limitado al código nuevo. |
+| Maintainability rating | `sqale_rating` | Rating A-E basado en el technical debt ratio. |
+| Maintainability rating on new code | `new_maintainability_rating` | Rating de mantenibilidad solo para código nuevo. |
+
+La escala de maintainability rating depende del porcentaje de deuda técnica: A es hasta 5%, B entre 5% y 10%, C entre 10% y 20%, D entre 20% y 50%, y E por encima de 50%.
+
+## Coverage
+
+Coverage mide cuánto código fue ejecutado por tests. SonarQube Cloud no genera cobertura por sí solo: importa reportes externos generados por herramientas como `gcovr`, `lcov`, `llvm-cov`, `JaCoCo`, etc. En tu caso C/C++, estas métricas dependen de que el CI genere e importe bien `coverage-sonarqube.xml`.
+
+| Métrica | Key | Qué implica |
+|---|---|---|
+| Coverage | `coverage` | Métrica combinada de cobertura de líneas y cobertura de condiciones. Responde: "¿qué parte del código fuente fue cubierta por tests?". |
+| Coverage on new code | `new_coverage` | Cobertura considerando solo código nuevo. |
+| Lines to cover | `lines_to_cover` | Líneas ejecutables que podrían cubrirse con tests. No incluye comentarios ni líneas en blanco. |
+| Lines to cover on new code | `new_lines_to_cover` | Líneas cubribles en código nuevo. |
+| Uncovered lines | `uncovered_lines` | Líneas ejecutables no cubiertas por tests. |
+| Uncovered lines on new code | `new_uncovered_lines` | Líneas nuevas no cubiertas. |
+| Line coverage | `line_coverage` | Porcentaje de líneas ejecutables que fueron ejecutadas por tests. |
+| Line coverage on new code | `new_line_coverage` | Cobertura de líneas en código nuevo. |
+| Condition coverage / Branch coverage | `branch_coverage` | Cobertura de condiciones booleanas; pregunta si cada expresión booleana fue evaluada tanto como `true` como `false`. |
+| Condition coverage on new code | `new_branch_coverage` | Cobertura de condiciones en código nuevo. |
+| Uncovered conditions | `uncovered_conditions` | Cantidad de condiciones no cubiertas por tests. |
+| Uncovered conditions on new code | `new_uncovered_conditions` | Condiciones nuevas no cubiertas. |
+| Conditions by line | `conditions_by_line` | Cantidad de condiciones detectadas por línea. |
+| Covered conditions by line | `covered_conditions_by_line` | Cantidad de condiciones cubiertas por línea. |
+| Line coverage hits | `coverage_line_hist_data` | Lista de líneas cubiertas. Es más un dato técnico que una métrica agregada. |
+| Condition coverage hits | `branch_coverage_hits_data` | Lista de condiciones cubiertas. También es más técnico. |
+
+En un proyecto de V&V, las más útiles suelen ser `coverage`, `line_coverage`, `branch_coverage`, `uncovered_lines` y `uncovered_conditions`.
+
+## Unit Tests
+
+Estas métricas aparecen si importás reportes de ejecución de tests. En tu caso dependen de que `sonar-test-execution.xml` sea reconocido por SQC.
+
+| Métrica | Key | Qué implica |
+|---|---|---|
+| Unit tests | `tests` | Cantidad de tests reportados. |
+| Unit test errors | `test_errors` | Tests que terminaron con error. |
+| Unit test failures | `test_failures` | Tests que fallaron por una condición no esperada. |
+| Skipped unit tests | `skipped_tests` | Tests omitidos. |
+| Unit tests duration | `test_execution_time` | Tiempo total de ejecución de tests. |
+| Unit test success density | `test_success_density` | Porcentaje de tests exitosos: (`tests` - (`errors` + `failures`)) / `tests` * 100. |
+
+Diferencia práctica: coverage dice cuánto código ejecutaron los tests; unit tests dice cuántos tests se ejecutaron y con qué resultado.
+
+## Duplications
+
+Duplications mide código repetido. Esto impacta mantenibilidad porque un bug o cambio de lógica puede tener que corregirse en varios lugares. SonarQube considera duplicación según tokens o statements, dependiendo del lenguaje; para proyectos no Java requiere al menos 100 tokens sucesivos duplicados y una cantidad mínima de líneas según lenguaje.
+
+| Métrica | Key | Qué implica |
+|---|---|---|
+| Duplicated lines density | `duplicated_lines_density` | Porcentaje de líneas duplicadas respecto del total: `duplicated_lines / lines * 100`. |
+| Duplicated lines density on new code | `new_duplicated_lines_density` | Porcentaje de duplicación en código nuevo. |
+| Duplicated lines | `duplicated_lines` | Número de líneas involucradas en duplicación. |
+| Duplicated lines on new code | `new_duplicated_lines` | Líneas duplicadas en código nuevo. |
+| Duplicated blocks | `duplicated_blocks` | Cantidad de bloques duplicados. |
+| Duplicated blocks on new code | `new_duplicated_blocks` | Bloques duplicados en código nuevo. |
+| Duplicated files | `duplicated_files` | Archivos involucrados en duplicaciones. |
+
+Para ION-DTN, esta métrica puede ayudarte a detectar lógica repetida entre módulos, CLAs, adaptaciones de plataforma o variantes de protocolo.
+
+## Size
+
+Size mide tamaño físico y estructural del código. No indica calidad por sí sola, pero sirve para comparar módulos, estimar esfuerzo de revisión y priorizar áreas grandes.
+
+| Métrica | Key | Qué implica |
+|---|---|---|
+| New lines | `new_lines` | Líneas físicas en código nuevo. |
+| Lines of code | `ncloc` | Líneas físicas con contenido que no es whitespace ni comentario. Es la métrica más útil para tamaño real del código. |
+| Lines | `lines` | Líneas físicas totales, incluyendo comentarios y líneas en blanco. |
+| Statements | `statements` | Cantidad de sentencias. |
+| Functions | `functions` | Cantidad de funciones, métodos o equivalentes según lenguaje. En C/C++, funciones. |
+| Classes | `classes` | Cantidad de clases o estructuras equivalentes en lenguajes orientados a objetos. En C puro normalmente no es relevante. |
+| Files | `files` | Cantidad de archivos analizados. |
+| Comment lines | `comment_lines` | Líneas de comentario o código comentado. |
+| Comments (%) | `comment_lines_density` | Densidad de comentarios: `comment_lines / (lines + comment_lines) * 100`. |
+| Lines of code per language | `ncloc_language_distribution` | Distribución de líneas no comentadas por lenguaje. |
+| Projects | `projects` | Cantidad de proyectos dentro de un portfolio; aplica más a portfolios que a un proyecto individual. |
+
+Para V&V, `ncloc`, `files`, `functions` y `statements` son muy útiles porque aproximan el volumen de revisión.
+
+## Complexity
+
+Complexity mide dificultad estructural del código. SonarQube usa dos métricas principales: complejidad ciclomática y complejidad cognitiva.
+
+| Métrica | Key | Qué implica |
+|---|---|---|
+| Cyclomatic complexity | `complexity` | Mide la cantidad de caminos posibles a través del código. Sube con ramas, condiciones, bucles, `switch`, operadores lógicos, etc. |
+| Cognitive complexity | `cognitive_complexity` | Mide qué tan difícil es entender el flujo de control. Penaliza estructuras anidadas y flujos difíciles de seguir. |
+
+Para C/C++/Objective-C, SonarQube incrementa la complejidad ciclomática cuando detecta estructuras como `if`, `while`, `do while`, `for`, `case`, `default`, operadores `&&` y `||`, operador ternario `?`, y lambdas.
+
+| Métrica | Pregunta que responde |
+|---|---|
+| `complexity` | "¿Cuántos caminos lógicos tiene este código?" |
+| `cognitive_complexity` | "¿Qué tan difícil es entender este código para una persona?" |
+
+Para evaluación técnica, una función con complejidad alta suele requerir más tests, más revisión y más cuidado al modificarla.
+
+## Issues
+
+Issues es la categoría general de hallazgos. Incluye bugs, vulnerabilities, code smells y security hotspots, dependiendo del tipo de issue y de la experiencia/configuración. Las métricas de issues sirven para ver estado, severidad y cantidad total de problemas.
+
+| Métrica | Key | Qué implica |
+|---|---|---|
+| Issues | `violations` | Número total de issues en todos los estados. |
+| Issues on new code | `new_violations` | Issues introducidos por primera vez en código nuevo. |
+| Accepted issues | `accepted_issues` | Issues marcados como aceptados; se reconoce el problema pero se decide no corregirlo por ahora. |
+| Accepted issues on new code | `new_accepted_issues` | Issues aceptados en código nuevo. |
+| Open issues | `open_issues` | Issues abiertos, pendientes de resolución. |
+| False positive issues | `false_positive_issues` | Issues marcados como falso positivo. |
+| Blocker issues, software quality | `software_quality_blocker_issues` | Issues con severidad blocker respecto a una software quality. |
+| High issues, software quality | `software_quality_high_issues` | Issues con severidad high respecto a una software quality. |
+| Medium issues, software quality | `software_quality_medium_issues` | Issues con severidad medium respecto a una software quality. |
+| Low issues, software quality | `software_quality_low_issues` | Issues con severidad low respecto a una software quality. |
+| Info issues, software quality | `software_quality_info_issues` | Issues informativos respecto a software quality. |
+| Blocker issues, type | `blocker_violations` | Issues con severidad type blocker. |
+| Critical issues, type | `critical_violations` | Issues con severidad type critical. |
+| Major issues, type | `major_violations` | Issues con severidad type major. |
+| Minor issues, type | `minor_violations` | Issues con severidad type minor. |
+| Info issues, type | `info_violations` | Issues con severidad type info. |
+
+Sonar distingue severidades asociadas a software qualities (`security`, `reliability`, `maintainability`) y severidades asociadas a tipos (`vulnerability`, `bug`, `code smell`). Las condiciones del Quality Gate relacionadas con severidad usan actualmente severidades de tipo.
+
+## Quality Gate
+
+Quality Gate es el conjunto de condiciones que decide si el proyecto o el código nuevo cumplen el estándar definido. En tu caso Free, no lo estás usando para bloquear GitHub Actions, pero sigue siendo útil como indicador dentro de SQC.
+
+| Métrica | Key | Qué implica |
+|---|---|---|
+| Quality gate status | `alert_status` | Estado general del gate: `OK` o `ERROR`. |
+| Quality gate details | `quality_gate_details` | Detalle de cada condición del gate y si pasó o falló. |
+
+Ejemplo: puede fallar porque la cobertura en código nuevo está debajo del umbral, porque hay vulnerabilidades nuevas, bugs nuevos o duplicación excesiva.
+
+## Cómo leer estas métricas para ION-DTN
+
+Para un proyecto como ION-DTN, orientado a análisis de calidad/V&V, yo priorizaría así:
+
+| Objetivo | Métricas principales |
+|---|---|
+| Tamaño del código base | `ncloc`, `files`, `functions`, `statements`, `lines` |
+| Complejidad | `complexity`, `cognitive_complexity` |
+| Confiabilidad | `bugs`, `reliability_rating`, `reliability_remediation_effort` |
+| Seguridad | `vulnerabilities`, `security_rating`, `security_hotspots`, `security_review_rating` |
+| Mantenibilidad | `code_smells`, `sqale_index`, `sqale_debt_ratio`, `sqale_rating` |
+| Tests | `tests`, `test_failures`, `test_errors`, `test_success_density` |
+| Cobertura | `coverage`, `line_coverage`, `branch_coverage`, `uncovered_lines`, `uncovered_conditions` |
+| Duplicación | `duplicated_lines_density`, `duplicated_lines`, `duplicated_blocks`, `duplicated_files` |
+| Control de calidad | `alert_status`, `quality_gate_details`, `new_violations` |

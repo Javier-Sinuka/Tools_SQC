@@ -25,7 +25,7 @@ Salida:
 Uso:
   export SONAR_TOKEN="tu_token"
   python3 export_sonar_metrics.py
-  python3 export_sonar_metrics.py --project-key "Javier-Sinuka_ION-DTN" --output-dir "metrics/ion/"
+  python3 export_sonar_metrics.py --project-key "<PROJECT_KEY>" --output-dir "metrics/"
 """
 
 from __future__ import annotations
@@ -45,8 +45,8 @@ from typing import Any, Dict, Iterable, List, Optional, Sequence, Tuple
 
 BASE_URL = "https://sonarcloud.io"
 
-DEFAULT_PROJECT_KEY = os.environ.get("SONAR_PROJECT_KEY", "Javier-Sinuka_ION-DTN")
-DEFAULT_BRANCH = os.environ.get("SONAR_BRANCH", "integration")
+DEFAULT_PROJECT_KEY = os.environ.get("SONAR_PROJECT_KEY")
+DEFAULT_BRANCH = os.environ.get("SONAR_BRANCH")
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 DEFAULT_OUTPUT_DIR = Path(os.environ.get("SONAR_OUTPUT_DIR", "metrics"))
@@ -901,7 +901,11 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--branch",
         default=DEFAULT_BRANCH,
-        help=f"Rama a consultar. Default: {DEFAULT_BRANCH}",
+        help=(
+            "Rama a consultar. "
+            "Si no se indica, se usa la rama principal del proyecto en SonarQube Cloud. "
+            f"Default actual: {DEFAULT_BRANCH}"
+        ),
     )
 
     parser.add_argument(

@@ -1,0 +1,493 @@
+{
+  "project": "Javier-Sinuka_hardy",
+  "branch": null,
+  "qualifiers": "FIL",
+  "components": [
+    {
+      "id": "AZ4kVLz7ORrDl11IiPRR",
+      "key": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/cfs-config/bpnode_adup.c",
+      "name": "bpnode_adup.c",
+      "qualifier": "FIL",
+      "path": "tests/interop/NASA-cFS/cfs-config/bpnode_adup.c",
+      "language": "c",
+      "measures": [
+        {
+          "metric": "complexity",
+          "value": "0"
+        },
+        {
+          "metric": "functions",
+          "value": "0"
+        },
+        {
+          "metric": "lines",
+          "value": "48"
+        },
+        {
+          "metric": "ncloc",
+          "value": "28"
+        },
+        {
+          "metric": "statements",
+          "value": "0"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "violations",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4kVLz7ORrDl11IiPRS",
+      "key": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/cfs-config/bpnode_mission_cfg.h",
+      "name": "bpnode_mission_cfg.h",
+      "qualifier": "FIL",
+      "path": "tests/interop/NASA-cFS/cfs-config/bpnode_mission_cfg.h",
+      "language": "c",
+      "measures": [
+        {
+          "metric": "lines",
+          "value": "24"
+        },
+        {
+          "metric": "ncloc",
+          "value": "14"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "violations",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4kVLz7ORrDl11IiPRU",
+      "key": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/cfs-config/cfe_tbl_platform_cfg.h",
+      "name": "cfe_tbl_platform_cfg.h",
+      "qualifier": "FIL",
+      "path": "tests/interop/NASA-cFS/cfs-config/cfe_tbl_platform_cfg.h",
+      "language": "c",
+      "measures": [
+        {
+          "metric": "lines",
+          "value": "20"
+        },
+        {
+          "metric": "ncloc",
+          "value": "16"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "violations",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4kVLz7ORrDl11IiPRY",
+      "key": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/echo_app/fsw/src/echo_app.c",
+      "name": "echo_app.c",
+      "qualifier": "FIL",
+      "path": "tests/interop/NASA-cFS/echo_app/fsw/src/echo_app.c",
+      "language": "c",
+      "measures": [
+        {
+          "metric": "cognitive_complexity",
+          "value": "8",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "6"
+        },
+        {
+          "metric": "functions",
+          "value": "1"
+        },
+        {
+          "metric": "lines",
+          "value": "72"
+        },
+        {
+          "metric": "ncloc",
+          "value": "38"
+        },
+        {
+          "metric": "statements",
+          "value": "19"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "violations",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4kVLz7ORrDl11IiPRT",
+      "key": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/cfs-config/sch_lab_table.c",
+      "name": "sch_lab_table.c",
+      "qualifier": "FIL",
+      "path": "tests/interop/NASA-cFS/cfs-config/sch_lab_table.c",
+      "language": "c",
+      "measures": [
+        {
+          "metric": "complexity",
+          "value": "0"
+        },
+        {
+          "metric": "functions",
+          "value": "0"
+        },
+        {
+          "metric": "lines",
+          "value": "22"
+        },
+        {
+          "metric": "ncloc",
+          "value": "17"
+        },
+        {
+          "metric": "statements",
+          "value": "0"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "violations",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4kVLz7ORrDl11IiPRW",
+      "key": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+      "name": "stcpsock_intf.c",
+      "qualifier": "FIL",
+      "path": "tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+      "language": "c",
+      "measures": [
+        {
+          "metric": "code_smells",
+          "value": "4",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "90",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "69"
+        },
+        {
+          "metric": "functions",
+          "value": "8"
+        },
+        {
+          "metric": "lines",
+          "value": "526"
+        },
+        {
+          "metric": "ncloc",
+          "value": "371"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "1",
+          "bestValue": false
+        },
+        {
+          "metric": "statements",
+          "value": "207"
+        },
+        {
+          "metric": "violations",
+          "value": "4",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "44",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    }
+  ]
+}

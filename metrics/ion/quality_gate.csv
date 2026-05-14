@@ -1,0 +1,7 @@
+status,metric,comparator,actualValue,errorThreshold,periodIndex
+ERROR,new_reliability_rating,GT,5,1,1
+ERROR,new_security_rating,GT,3,1,1
+ERROR,new_maintainability_rating,GT,1,1,1
+ERROR,new_coverage,LT,0.0,80,1
+ERROR,new_duplicated_lines_density,GT,98.8,3,1
+ERROR,new_security_hotspots_reviewed,LT,0.0,100,1

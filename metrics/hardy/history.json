@@ -1,0 +1,120 @@
+{
+  "project": "Javier-Sinuka_hardy",
+  "branch": null,
+  "measures": [
+    {
+      "metric": "bugs",
+      "history": [
+        {
+          "date": "2026-05-14T02:33:04+0000",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "metric": "vulnerabilities",
+      "history": [
+        {
+          "date": "2026-05-14T02:33:04+0000",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "metric": "security_hotspots",
+      "history": [
+        {
+          "date": "2026-05-14T02:33:04+0000",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "metric": "code_smells",
+      "history": [
+        {
+          "date": "2026-05-14T02:33:04+0000",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "metric": "coverage",
+      "history": [
+        {
+          "date": "2026-05-14T02:33:04+0000"
+        }
+      ]
+    },
+    {
+      "metric": "line_coverage",
+      "history": [
+        {
+          "date": "2026-05-14T02:33:04+0000"
+        }
+      ]
+    },
+    {
+      "metric": "branch_coverage",
+      "history": [
+        {
+          "date": "2026-05-14T02:33:04+0000"
+        }
+      ]
+    },
+    {
+      "metric": "duplicated_lines_density",
+      "history": [
+        {
+          "date": "2026-05-14T02:33:04+0000",
+          "value": "0.0"
+        }
+      ]
+    },
+    {
+      "metric": "ncloc",
+      "history": [
+        {
+          "date": "2026-05-14T02:33:04+0000",
+          "value": "484"
+        }
+      ]
+    },
+    {
+      "metric": "complexity",
+      "history": [
+        {
+          "date": "2026-05-14T02:33:04+0000",
+          "value": "75"
+        }
+      ]
+    },
+    {
+      "metric": "cognitive_complexity",
+      "history": [
+        {
+          "date": "2026-05-14T02:33:04+0000",
+          "value": "98"
+        }
+      ]
+    },
+    {
+      "metric": "sqale_index",
+      "history": [
+        {
+          "date": "2026-05-14T02:33:04+0000",
+          "value": "44"
+        }
+      ]
+    },
+    {
+      "metric": "violations",
+      "history": [
+        {
+          "date": "2026-05-14T02:33:04+0000",
+          "value": "4"
+        }
+      ]
+    }
+  ]
+}

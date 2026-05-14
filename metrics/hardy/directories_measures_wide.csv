@@ -1,0 +1,5 @@
+directory,key,path,qualifier,ncloc,lines,functions,statements,complexity,cognitive_complexity,coverage,line_coverage,branch_coverage,duplicated_lines_density,bugs,vulnerabilities,security_hotspots,code_smells,violations,sqale_index,reliability_rating,security_rating,sqale_rating
+cfs-config,Javier-Sinuka_hardy:tests/interop/NASA-cFS/cfs-config,tests/interop/NASA-cFS/cfs-config,DIR,75,114,0,0,0,0,,,,0.0,0,0,0,0,0,0,1.0,1.0,1.0
+echo_app/fsw/src,Javier-Sinuka_hardy:tests/interop/NASA-cFS/echo_app/fsw/src,tests/interop/NASA-cFS/echo_app/fsw/src,DIR,38,72,1,19,6,8,,,,0.0,0,0,0,0,0,0,1.0,1.0,1.0
+stcpsock_intf,Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf,tests/interop/NASA-cFS/stcpsock_intf,DIR,371,526,8,207,69,90,,,,0.0,0,0,1,4,4,44,1.0,1.0,1.0
+tests/interop/NASA-cFS,Javier-Sinuka_hardy:tests/interop/NASA-cFS,tests/interop/NASA-cFS,DIR,484,712,9,226,75,98,,,,0.0,0,0,1,4,4,44,1.0,1.0,1.0

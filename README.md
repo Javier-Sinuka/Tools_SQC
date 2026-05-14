@@ -63,7 +63,7 @@ sqc/tools_sqc/metrics/ion/
 
 Permite consultar una rama especifica del proyecto.
 
-Si no se pasa, usa el valor por defecto definido en el script o en la variable de entorno `SONAR_BRANCH`.
+Si no se pasa, el script consulta la rama principal del proyecto en SonarQube Cloud. Si definis la variable de entorno `SONAR_BRANCH`, ese valor se usa como default.
 
 Ejemplo:
 

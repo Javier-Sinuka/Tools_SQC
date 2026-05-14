@@ -1,0 +1,781 @@
+{
+  "project": "Javier-Sinuka_hardy",
+  "branch": null,
+  "total": 4,
+  "issues": [
+    {
+      "key": "AZ4kVMFdORrDl11IiPRc",
+      "rule": "c:S3776",
+      "severity": "CRITICAL",
+      "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+      "project": "Javier-Sinuka_hardy",
+      "line": 248,
+      "hash": "b36b6c1ad290d5b838e73fa5c809963f",
+      "textRange": {
+        "startLine": 248,
+        "endLine": 248,
+        "startOffset": 13,
+        "endOffset": 37
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 255,
+                "endLine": 255,
+                "startOffset": 4,
+                "endOffset": 6
+              },
+              "msg": "+1"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 257,
+                "endLine": 257,
+                "startOffset": 8,
+                "endOffset": 10
+              },
+              "msg": "+2 (incl 1 for nesting)"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 261,
+                "endLine": 261,
+                "startOffset": 8,
+                "endOffset": 10
+              },
+              "msg": "+2 (incl 1 for nesting)"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 263,
+                "endLine": 263,
+                "startOffset": 12,
+                "endOffset": 14
+              },
+              "msg": "+3 (incl 2 for nesting)"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 290,
+                "endLine": 290,
+                "startOffset": 4,
+                "endOffset": 6
+              },
+              "msg": "+1"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 295,
+                "endLine": 295,
+                "startOffset": 4,
+                "endOffset": 6
+              },
+              "msg": "+1"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 299,
+                "endLine": 299,
+                "startOffset": 4,
+                "endOffset": 9
+              },
+              "msg": "+1"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 304,
+                "endLine": 304,
+                "startOffset": 8,
+                "endOffset": 10
+              },
+              "msg": "+2 (incl 1 for nesting)"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 306,
+                "endLine": 306,
+                "startOffset": 12,
+                "endOffset": 14
+              },
+              "msg": "+3 (incl 2 for nesting)"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 306,
+                "endLine": 306,
+                "startOffset": 22,
+                "endOffset": 24
+              },
+              "msg": "+1"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 316,
+                "endLine": 316,
+                "startOffset": 4,
+                "endOffset": 6
+              },
+              "msg": "+1"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 323,
+                "endLine": 323,
+                "startOffset": 8,
+                "endOffset": 10
+              },
+              "msg": "+2 (incl 1 for nesting)"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 329,
+                "endLine": 329,
+                "startOffset": 8,
+                "endOffset": 10
+              },
+              "msg": "+2 (incl 1 for nesting)"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 341,
+                "endLine": 341,
+                "startOffset": 4,
+                "endOffset": 9
+              },
+              "msg": "+1"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 346,
+                "endLine": 346,
+                "startOffset": 8,
+                "endOffset": 10
+              },
+              "msg": "+2 (incl 1 for nesting)"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 348,
+                "endLine": 348,
+                "startOffset": 12,
+                "endOffset": 14
+              },
+              "msg": "+3 (incl 2 for nesting)"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 348,
+                "endLine": 348,
+                "startOffset": 22,
+                "endOffset": 24
+              },
+              "msg": "+1"
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 29 to the 25 allowed.",
+      "effort": "9min",
+      "debt": "9min",
+      "author": "rtaylor@aalyria.com",
+      "tags": [
+        "brain-overload"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2026-04-11T12:50:55+0000",
+      "updateDate": "2026-05-14T02:33:04+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "FOCUSED",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "hardy",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "63c028eb-6c65-46c3-9d3c-ad45dc65f719",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4kVMFdORrDl11IiPRd",
+      "rule": "c:S3776",
+      "severity": "CRITICAL",
+      "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+      "project": "Javier-Sinuka_hardy",
+      "line": 431,
+      "hash": "94c6af8334e27040677b8901b4456879",
+      "textRange": {
+        "startLine": 431,
+        "endLine": 431,
+        "startOffset": 13,
+        "endOffset": 27
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 437,
+                "endLine": 437,
+                "startOffset": 4,
+                "endOffset": 6
+              },
+              "msg": "+1"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 437,
+                "endLine": 437,
+                "startOffset": 21,
+                "endOffset": 23
+              },
+              "msg": "+1"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 441,
+                "endLine": 441,
+                "startOffset": 8,
+                "endOffset": 14
+              },
+              "msg": "+2 (incl 1 for nesting)"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 449,
+                "endLine": 449,
+                "startOffset": 16,
+                "endOffset": 18
+              },
+              "msg": "+3 (incl 2 for nesting)"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 451,
+                "endLine": 451,
+                "startOffset": 20,
+                "endOffset": 22
+              },
+              "msg": "+4 (incl 3 for nesting)"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 451,
+                "endLine": 451,
+                "startOffset": 47,
+                "endOffset": 49
+              },
+              "msg": "+1"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 453,
+                "endLine": 453,
+                "startOffset": 20,
+                "endOffset": 24
+              },
+              "msg": "+1"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 456,
+                "endLine": 456,
+                "startOffset": 16,
+                "endOffset": 20
+              },
+              "msg": "+1"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 459,
+                "endLine": 459,
+                "startOffset": 20,
+                "endOffset": 22
+              },
+              "msg": "+4 (incl 3 for nesting)"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 469,
+                "endLine": 469,
+                "startOffset": 80,
+                "endOffset": 81
+              },
+              "msg": "+3 (incl 2 for nesting)"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 469,
+                "endLine": 469,
+                "startOffset": 53,
+                "endOffset": 55
+              },
+              "msg": "+1"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 487,
+                "endLine": 487,
+                "startOffset": 16,
+                "endOffset": 18
+              },
+              "msg": "+3 (incl 2 for nesting)"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 487,
+                "endLine": 487,
+                "startOffset": 65,
+                "endOffset": 67
+              },
+              "msg": "+1"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 499,
+                "endLine": 499,
+                "startOffset": 16,
+                "endOffset": 18
+              },
+              "msg": "+3 (incl 2 for nesting)"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 508,
+                "endLine": 508,
+                "startOffset": 16,
+                "endOffset": 18
+              },
+              "msg": "+3 (incl 2 for nesting)"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 514,
+                "endLine": 514,
+                "startOffset": 16,
+                "endOffset": 18
+              },
+              "msg": "+3 (incl 2 for nesting)"
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Refactor this function to reduce its Cognitive Complexity from 35 to the 25 allowed.",
+      "effort": "15min",
+      "debt": "15min",
+      "author": "rtaylor@aalyria.com",
+      "tags": [
+        "brain-overload"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2026-04-11T12:50:55+0000",
+      "updateDate": "2026-05-14T02:33:04+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "FOCUSED",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "hardy",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "63c028eb-6c65-46c3-9d3c-ad45dc65f719",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4kVMFdORrDl11IiPRe",
+      "rule": "c:S134",
+      "severity": "CRITICAL",
+      "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+      "project": "Javier-Sinuka_hardy",
+      "line": 451,
+      "hash": "b22e92984670990f4ac08c1e47955344",
+      "textRange": {
+        "startLine": 451,
+        "endLine": 451,
+        "startOffset": 20,
+        "endOffset": 22
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 437,
+                "endLine": 437,
+                "startOffset": 4,
+                "endOffset": 6
+              },
+              "msg": "Nesting level 1"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 441,
+                "endLine": 441,
+                "startOffset": 8,
+                "endOffset": 14
+              },
+              "msg": "Nesting level 2"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 449,
+                "endLine": 449,
+                "startOffset": 16,
+                "endOffset": 18
+              },
+              "msg": "Nesting level 3"
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Refactor this code to not nest more than 3 if|for|do|while|switch statements.",
+      "effort": "10min",
+      "debt": "10min",
+      "author": "rtaylor@aalyria.com",
+      "tags": [
+        "brain-overload"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2026-04-11T12:50:55+0000",
+      "updateDate": "2026-05-14T02:33:04+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "FOCUSED",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "hardy",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "63c028eb-6c65-46c3-9d3c-ad45dc65f719",
+      "lastChangeSource": "ANALYSIS"
+    },
+    {
+      "key": "AZ4kVMFdORrDl11IiPRf",
+      "rule": "c:S134",
+      "severity": "CRITICAL",
+      "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+      "project": "Javier-Sinuka_hardy",
+      "line": 459,
+      "hash": "02d8b5c2076ba0f431e684b07d105147",
+      "textRange": {
+        "startLine": 459,
+        "endLine": 459,
+        "startOffset": 20,
+        "endOffset": 22
+      },
+      "flows": [
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 437,
+                "endLine": 437,
+                "startOffset": 4,
+                "endOffset": 6
+              },
+              "msg": "Nesting level 1"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 441,
+                "endLine": 441,
+                "startOffset": 8,
+                "endOffset": 14
+              },
+              "msg": "Nesting level 2"
+            }
+          ]
+        },
+        {
+          "locations": [
+            {
+              "component": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c",
+              "textRange": {
+                "startLine": 449,
+                "endLine": 449,
+                "startOffset": 16,
+                "endOffset": 18
+              },
+              "msg": "Nesting level 3"
+            }
+          ]
+        }
+      ],
+      "status": "OPEN",
+      "message": "Refactor this code to not nest more than 3 if|for|do|while|switch statements.",
+      "effort": "10min",
+      "debt": "10min",
+      "author": "rtaylor@aalyria.com",
+      "tags": [
+        "brain-overload"
+      ],
+      "transitions": [
+        "accept",
+        "confirm",
+        "resolve",
+        "falsepositive",
+        "wontfix"
+      ],
+      "actions": [
+        "set_type",
+        "set_tags",
+        "comment",
+        "set_severity",
+        "assign"
+      ],
+      "comments": [],
+      "creationDate": "2026-04-11T12:50:55+0000",
+      "updateDate": "2026-05-14T02:33:04+0000",
+      "type": "CODE_SMELL",
+      "organization": "javier-sinuka",
+      "cleanCodeAttribute": "FOCUSED",
+      "cleanCodeAttributeCategory": "ADAPTABLE",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "hardy",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "63c028eb-6c65-46c3-9d3c-ad45dc65f719",
+      "lastChangeSource": "ANALYSIS"
+    }
+  ]
+}

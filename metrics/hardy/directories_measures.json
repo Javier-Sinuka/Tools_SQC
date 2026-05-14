@@ -1,0 +1,343 @@
+{
+  "project": "Javier-Sinuka_hardy",
+  "branch": null,
+  "qualifiers": "DIR",
+  "components": [
+    {
+      "id": "AZ4kVLz7ORrDl11IiPRV",
+      "key": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/cfs-config",
+      "name": "cfs-config",
+      "qualifier": "DIR",
+      "path": "tests/interop/NASA-cFS/cfs-config",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "complexity",
+          "value": "0"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "functions",
+          "value": "0"
+        },
+        {
+          "metric": "lines",
+          "value": "114"
+        },
+        {
+          "metric": "ncloc",
+          "value": "75"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "0"
+        },
+        {
+          "metric": "violations",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4kVLz7ORrDl11IiPRZ",
+      "key": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/echo_app/fsw/src",
+      "name": "echo_app/fsw/src",
+      "qualifier": "DIR",
+      "path": "tests/interop/NASA-cFS/echo_app/fsw/src",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "8",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "6"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "functions",
+          "value": "1"
+        },
+        {
+          "metric": "lines",
+          "value": "72"
+        },
+        {
+          "metric": "ncloc",
+          "value": "38"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "statements",
+          "value": "19"
+        },
+        {
+          "metric": "violations",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4kVLz7ORrDl11IiPRX",
+      "key": "Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf",
+      "name": "stcpsock_intf",
+      "qualifier": "DIR",
+      "path": "tests/interop/NASA-cFS/stcpsock_intf",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "4",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "90",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "69"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "functions",
+          "value": "8"
+        },
+        {
+          "metric": "lines",
+          "value": "526"
+        },
+        {
+          "metric": "ncloc",
+          "value": "371"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "1",
+          "bestValue": false
+        },
+        {
+          "metric": "statements",
+          "value": "207"
+        },
+        {
+          "metric": "violations",
+          "value": "4",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "44",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AZ4kVLz7ORrDl11IiPRa",
+      "key": "Javier-Sinuka_hardy:tests/interop/NASA-cFS",
+      "name": "tests/interop/NASA-cFS",
+      "qualifier": "DIR",
+      "path": "tests/interop/NASA-cFS",
+      "measures": [
+        {
+          "metric": "bugs",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "code_smells",
+          "value": "4",
+          "bestValue": false
+        },
+        {
+          "metric": "cognitive_complexity",
+          "value": "98",
+          "bestValue": false
+        },
+        {
+          "metric": "complexity",
+          "value": "75"
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        },
+        {
+          "metric": "functions",
+          "value": "9"
+        },
+        {
+          "metric": "lines",
+          "value": "712"
+        },
+        {
+          "metric": "ncloc",
+          "value": "484"
+        },
+        {
+          "metric": "security_hotspots",
+          "value": "1",
+          "bestValue": false
+        },
+        {
+          "metric": "statements",
+          "value": "226"
+        },
+        {
+          "metric": "violations",
+          "value": "4",
+          "bestValue": false
+        },
+        {
+          "metric": "vulnerabilities",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "reliability_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "security_rating",
+          "value": "1.0",
+          "bestValue": true
+        },
+        {
+          "metric": "sqale_index",
+          "value": "44",
+          "bestValue": false
+        },
+        {
+          "metric": "sqale_rating",
+          "value": "1.0",
+          "bestValue": true
+        }
+      ]
+    }
+  ]
+}

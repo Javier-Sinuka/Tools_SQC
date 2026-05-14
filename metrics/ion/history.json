@@ -1,0 +1,171 @@
+{
+  "project": "Javier-Sinuka_ION-DTN",
+  "branch": "integration",
+  "measures": [
+    {
+      "metric": "bugs",
+      "history": [
+        {
+          "date": "2026-05-11T20:50:35+0000",
+          "value": "173"
+        },
+        {
+          "date": "2026-05-12T06:09:21+0000",
+          "value": "177"
+        }
+      ]
+    },
+    {
+      "metric": "vulnerabilities",
+      "history": [
+        {
+          "date": "2026-05-11T20:50:35+0000",
+          "value": "43"
+        },
+        {
+          "date": "2026-05-12T06:09:21+0000",
+          "value": "48"
+        }
+      ]
+    },
+    {
+      "metric": "security_hotspots",
+      "history": [
+        {
+          "date": "2026-05-11T20:50:35+0000",
+          "value": "674"
+        },
+        {
+          "date": "2026-05-12T06:09:21+0000",
+          "value": "535"
+        }
+      ]
+    },
+    {
+      "metric": "code_smells",
+      "history": [
+        {
+          "date": "2026-05-11T20:50:35+0000",
+          "value": "9211"
+        },
+        {
+          "date": "2026-05-12T06:09:21+0000",
+          "value": "8698"
+        }
+      ]
+    },
+    {
+      "metric": "coverage",
+      "history": [
+        {
+          "date": "2026-05-11T20:50:35+0000"
+        },
+        {
+          "date": "2026-05-12T06:09:21+0000",
+          "value": "0.0"
+        }
+      ]
+    },
+    {
+      "metric": "line_coverage",
+      "history": [
+        {
+          "date": "2026-05-11T20:50:35+0000"
+        },
+        {
+          "date": "2026-05-12T06:09:21+0000",
+          "value": "0.0"
+        }
+      ]
+    },
+    {
+      "metric": "branch_coverage",
+      "history": [
+        {
+          "date": "2026-05-11T20:50:35+0000"
+        },
+        {
+          "date": "2026-05-12T06:09:21+0000"
+        }
+      ]
+    },
+    {
+      "metric": "duplicated_lines_density",
+      "history": [
+        {
+          "date": "2026-05-11T20:50:35+0000",
+          "value": "57.4"
+        },
+        {
+          "date": "2026-05-12T06:09:21+0000",
+          "value": "59.1"
+        }
+      ]
+    },
+    {
+      "metric": "ncloc",
+      "history": [
+        {
+          "date": "2026-05-11T20:50:35+0000",
+          "value": "394989"
+        },
+        {
+          "date": "2026-05-12T06:09:21+0000",
+          "value": "380635"
+        }
+      ]
+    },
+    {
+      "metric": "complexity",
+      "history": [
+        {
+          "date": "2026-05-11T20:50:35+0000",
+          "value": "39937"
+        },
+        {
+          "date": "2026-05-12T06:09:21+0000",
+          "value": "33256"
+        }
+      ]
+    },
+    {
+      "metric": "cognitive_complexity",
+      "history": [
+        {
+          "date": "2026-05-11T20:50:35+0000",
+          "value": "45393"
+        },
+        {
+          "date": "2026-05-12T06:09:21+0000",
+          "value": "39129"
+        }
+      ]
+    },
+    {
+      "metric": "sqale_index",
+      "history": [
+        {
+          "date": "2026-05-11T20:50:35+0000",
+          "value": "58062"
+        },
+        {
+          "date": "2026-05-12T06:09:21+0000",
+          "value": "62218"
+        }
+      ]
+    },
+    {
+      "metric": "violations",
+      "history": [
+        {
+          "date": "2026-05-11T20:50:35+0000",
+          "value": "9427"
+        },
+        {
+          "date": "2026-05-12T06:09:21+0000",
+          "value": "8923"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "component": {
+    "key": "Javier-Sinuka_ION-DTN",
+    "name": "ION-DTN",
+    "qualifier": "TRK",
+    "branch": "integration",
+    "measures": [
+      {
+        "metric": "complexity",
+        "value": "33256"
+      },
+      {
+        "metric": "functions",
+        "value": "6011"
+      },
+      {
+        "metric": "new_vulnerabilities",
+        "periods": [
+          {
+            "index": 1,
+            "value": "6",
+            "bestValue": false
+          }
+        ]
+      },
+      {
+        "metric": "new_sqale_debt_ratio",
+        "periods": [
+          {
+            "index": 1,
+            "value": "0.3071181258150097",
+            "bestValue": false
+          }
+        ]
+      },
+      {
+        "metric": "statements",
+        "value": "130441"
+      },
+      {
+        "metric": "sqale_index",
+        "value": "62218",
+        "bestValue": false
+      },
+      {
+        "metric": "sqale_rating",
+        "value": "1.0",
+        "bestValue": true
+      },
+      {
+        "metric": "bugs",
+        "value": "177",
+        "bestValue": false
+      },
+      {
+        "metric": "new_technical_debt",
+        "periods": [
+          {
+            "index": 1,
+            "value": "19680",
+            "bestValue": false
+          }
+        ]
+      },
+      {
+        "metric": "ncloc",
+        "value": "380635"
+      },
+      {
+        "metric": "reliability_remediation_effort",
+        "value": "1607",
+        "bestValue": false
+      },
+      {
+        "metric": "lines",
+        "value": "556581"
+      },
+      {
+        "metric": "new_maintainability_rating",
+        "periods": [
+          {
+            "index": 1,
+            "value": "1.0",
+            "bestValue": true
+          }
+        ]
+      },
+      {
+        "metric": "reliability_rating",
+        "value": "5.0",
+        "bestValue": false
+      },
+      {
+        "metric": "code_smells",
+        "value": "8698",
+        "bestValue": false
+      },
+      {
+        "metric": "new_reliability_rating",
+        "periods": [
+          {
+            "index": 1,
+            "value": "5.0",
+            "bestValue": false
+          }
+        ]
+      },
+      {
+        "metric": "security_rating",
+        "value": "5.0",
+        "bestValue": false
+      },
+      {
+        "metric": "sqale_debt_ratio",
+        "value": "0.5",
+        "bestValue": false
+      },
+      {
+        "metric": "comment_lines_density",
+        "value": "15.6",
+        "bestValue": false
+      },
+      {
+        "metric": "new_bugs",
+        "periods": [
+          {
+            "index": 1,
+            "value": "56",
+            "bestValue": false
+          }
+        ]
+      },
+      {
+        "metric": "new_code_smells",
+        "periods": [
+          {
+            "index": 1,
+            "value": "2035",
+            "bestValue": false
+          }
+        ]
+      },
+      {
+        "metric": "comment_lines",
+        "value": "70209"
+      },
+      {
+        "metric": "cognitive_complexity",
+        "value": "39129",
+        "bestValue": false
+      },
+      {
+        "metric": "files",
+        "value": "960"
+      },
+      {
+        "metric": "vulnerabilities",
+        "value": "48",
+        "bestValue": false
+      },
+      {
+        "metric": "duplicated_lines_density",
+        "value": "59.1",
+        "bestValue": false
+      },
+      {
+        "metric": "duplicated_lines",
+        "value": "329187",
+        "bestValue": false
+      },
+      {
+        "metric": "security_remediation_effort",
+        "value": "1440",
+        "bestValue": false
+      },
+      {
+        "metric": "new_coverage",
+        "periods": [
+          {
+            "index": 1,
+            "value": "0.0",
+            "bestValue": false
+          }
+        ]
+      },
+      {
+        "metric": "security_hotspots_reviewed",
+        "value": "0.0",
+        "bestValue": false
+      },
+      {
+        "metric": "accepted_issues",
+        "value": "0",
+        "bestValue": true
+      },
+      {
+        "metric": "lines_to_cover",
+        "value": "118610"
+      },
+      {
+        "metric": "new_violations",
+        "periods": [
+          {
+            "index": 1,
+            "value": "2097",
+            "bestValue": false
+          }
+        ]
+      },
+      {
+        "metric": "duplicated_files",
+        "value": "491",
+        "bestValue": false
+      },
+      {
+        "metric": "line_coverage",
+        "value": "0.0",
+        "bestValue": false
+      },
+      {
+        "metric": "new_security_hotspots_reviewed",
+        "periods": [
+          {
+            "index": 1,
+            "value": "0.0",
+            "bestValue": false
+          }
+        ]
+      },
+      {
+        "metric": "coverage",
+        "value": "0.0",
+        "bestValue": false
+      },
+      {
+        "metric": "violations",
+        "value": "8923",
+        "bestValue": false
+      },
+      {
+        "metric": "new_security_rating",
+        "periods": [
+          {
+            "index": 1,
+            "value": "3.0",
+            "bestValue": false
+          }
+        ]
+      },
+      {
+        "metric": "security_hotspots",
+        "value": "535",
+        "bestValue": false
+      },
+      {
+        "metric": "security_review_rating",
+        "value": "5.0",
+        "bestValue": false
+      },
+      {
+        "metric": "new_security_hotspots",
+        "periods": [
+          {
+            "index": 1,
+            "value": "16",
+            "bestValue": false
+          }
+        ]
+      },
+      {
+        "metric": "uncovered_lines",
+        "value": "118610",
+        "bestValue": false
+      },
+      {
+        "metric": "duplicated_blocks",
+        "value": "1637",
+        "bestValue": false
+      },
+      {
+        "metric": "open_issues",
+        "value": "8923",
+        "bestValue": false
+      },
+      {
+        "metric": "new_security_review_rating",
+        "periods": [
+          {
+            "index": 1,
+            "value": "5.0",
+            "bestValue": false
+          }
+        ]
+      },
+      {
+        "metric": "new_duplicated_lines_density",
+        "periods": [
+          {
+            "index": 1,
+            "value": "98.83589550450235",
+            "bestValue": false
+          }
+        ]
+      },
+      {
+        "metric": "blocker_violations",
+        "value": "164",
+        "bestValue": false
+      },
+      {
+        "metric": "minor_violations",
+        "value": "3840",
+        "bestValue": false
+      },
+      {
+        "metric": "info_violations",
+        "value": "306",
+        "bestValue": false
+      },
+      {
+        "metric": "alert_status",
+        "value": "ERROR"
+      },
+      {
+        "metric": "major_violations",
+        "value": "3213",
+        "bestValue": false
+      },
+      {
+        "metric": "false_positive_issues",
+        "value": "0",
+        "bestValue": true
+      },
+      {
+        "metric": "quality_gate_details",
+        "value": "{\"level\":\"ERROR\",\"conditions\":[{\"metric\":\"new_reliability_rating\",\"op\":\"GT\",\"period\":1,\"error\":\"1\",\"actual\":\"5\",\"level\":\"ERROR\"},{\"metric\":\"new_security_rating\",\"op\":\"GT\",\"period\":1,\"error\":\"1\",\"actual\":\"3\",\"level\":\"ERROR\"},{\"metric\":\"new_maintainability_rating\",\"op\":\"GT\",\"period\":1,\"error\":\"1\",\"actual\":\"1\",\"level\":\"OK\"},{\"metric\":\"new_coverage\",\"op\":\"LT\",\"period\":1,\"error\":\"80\",\"actual\":\"0.0\",\"level\":\"ERROR\"},{\"metric\":\"new_duplicated_lines_density\",\"op\":\"GT\",\"period\":1,\"error\":\"3\",\"actual\":\"98.8\",\"level\":\"ERROR\"},{\"metric\":\"new_security_hotspots_reviewed\",\"op\":\"LT\",\"period\":1,\"error\":\"100\",\"actual\":\"0.0\",\"level\":\"ERROR\"}],\"ignoredConditions\":false}"
+      },
+      {
+        "metric": "critical_violations",
+        "value": "1400",
+        "bestValue": false
+      }
+    ]
+  }
+}

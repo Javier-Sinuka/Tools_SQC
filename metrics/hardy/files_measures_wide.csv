@@ -1,0 +1,7 @@
+file,key,path,qualifier,ncloc,lines,functions,statements,complexity,cognitive_complexity,coverage,line_coverage,branch_coverage,duplicated_lines_density,bugs,vulnerabilities,security_hotspots,code_smells,violations,sqale_index,reliability_rating,security_rating,sqale_rating
+bpnode_adup.c,Javier-Sinuka_hardy:tests/interop/NASA-cFS/cfs-config/bpnode_adup.c,tests/interop/NASA-cFS/cfs-config/bpnode_adup.c,FIL,28,48,0,0,0,0,,,,0.0,0,0,0,0,0,0,1.0,1.0,1.0
+bpnode_mission_cfg.h,Javier-Sinuka_hardy:tests/interop/NASA-cFS/cfs-config/bpnode_mission_cfg.h,tests/interop/NASA-cFS/cfs-config/bpnode_mission_cfg.h,FIL,14,24,,,,0,,,,0.0,0,0,0,0,0,0,1.0,1.0,1.0
+cfe_tbl_platform_cfg.h,Javier-Sinuka_hardy:tests/interop/NASA-cFS/cfs-config/cfe_tbl_platform_cfg.h,tests/interop/NASA-cFS/cfs-config/cfe_tbl_platform_cfg.h,FIL,16,20,,,,0,,,,0.0,0,0,0,0,0,0,1.0,1.0,1.0
+echo_app.c,Javier-Sinuka_hardy:tests/interop/NASA-cFS/echo_app/fsw/src/echo_app.c,tests/interop/NASA-cFS/echo_app/fsw/src/echo_app.c,FIL,38,72,1,19,6,8,,,,0.0,0,0,0,0,0,0,1.0,1.0,1.0
+sch_lab_table.c,Javier-Sinuka_hardy:tests/interop/NASA-cFS/cfs-config/sch_lab_table.c,tests/interop/NASA-cFS/cfs-config/sch_lab_table.c,FIL,17,22,0,0,0,0,,,,0.0,0,0,0,0,0,0,1.0,1.0,1.0
+stcpsock_intf.c,Javier-Sinuka_hardy:tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c,tests/interop/NASA-cFS/stcpsock_intf/stcpsock_intf.c,FIL,371,526,8,207,69,90,,,,0.0,0,0,1,4,4,44,1.0,1.0,1.0

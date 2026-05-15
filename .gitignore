@@ -1,2 +1,5 @@
 __pycache__/*
+**/__pycache__/*
 doc/guia_gitlab_pipelines_runner_docker.md
+comparative_analysis/output/*
+!comparative_analysis/output/.gitkeep

@@ -2,6 +2,8 @@
 
 Este proyecto contiene el script [export_sonar_metrics.py](/home/javier/Documents/HDTNProject/sqc/tools_sqc/export_sonar_metrics.py), cuya funcion es descargar metricas de un proyecto de SonarQube Cloud y exportarlas a archivos `JSON` y `CSV`.
 
+El analisis comparativo derivado se agrupo en la carpeta [comparative_analysis](/home/javier/Documents/HDTNProject/sqc/tools_sqc/comparative_analysis), para dejar `metrics/` reservado unicamente a las exportaciones crudas de SonarQube.
+
 ## Que descarga
 
 El script consulta la API de SonarQube Cloud y exporta:
@@ -31,7 +33,7 @@ export SONAR_TOKEN="tu_token"
 
 ### `--project-key`
 
-Indica el `project key` del proyecto en SonarQube Cloud que queres consultar.
+Indica el `project key` del proyecto en SonarQube Cloud.
 
 Si no se pasa, usa el valor por defecto definido en el script o en la variable de entorno `SONAR_PROJECT_KEY`.
 
@@ -106,6 +108,59 @@ Ejemplo:
 ```bash
 python3 export_sonar_metrics.py --output-dir "metrics/otra_carpeta/" --force
 ```
+
+## Analisis comparativo
+
+La carpeta [comparative_analysis](/home/javier/Documents/HDTNProject/sqc/tools_sqc/comparative_analysis) contiene:
+
+- [build_metrics_presence_matrix.py](/home/javier/Documents/HDTNProject/sqc/tools_sqc/comparative_analysis/build_metrics_presence_matrix.py): genera la matriz booleana comparativa a partir de `metrics/*/project_measures.csv`.
+- [build_metrics_presence_excel.py](/home/javier/Documents/HDTNProject/sqc/tools_sqc/comparative_analysis/build_metrics_presence_excel.py): toma el CSV consolidado y genera una tabla Excel agrupada usando `pandas + openpyxl`.
+- [metric_definitions.py](/home/javier/Documents/HDTNProject/sqc/tools_sqc/comparative_analysis/metric_definitions.py): definicion centralizada de las secciones y metricas 1.1 a 1.11.
+
+### Paso 1: construir la matriz booleana
+
+Para construir la tabla booleana entre implementaciones a partir de los CSV ya descargados en `metrics/`:
+
+```bash
+python3 comparative_analysis/build_metrics_presence_matrix.py
+```
+
+Por defecto genera:
+
+- `comparative_analysis/output/metrics_presence_matrix.csv`
+- `comparative_analysis/output/metrics_presence_matrix.md`
+
+Se marca `true` cuando una metrica existe en `project_measures.csv` y su `value` no esta vacio. Si la metrica no fue exportada o aparece sin valor, se marca `false`.
+
+Tambien se pueden cambiar las rutas:
+
+```bash
+python3 comparative_analysis/build_metrics_presence_matrix.py \
+  --metrics-dir "metrics" \
+  --output-csv "comparative_analysis/output/metrics_presence_matrix.csv" \
+  --output-md "comparative_analysis/output/metrics_presence_matrix.md"
+```
+
+### Paso 2: generar la tabla Excel
+
+Para crear un `.xlsx` legible y agrupado por seccion:
+
+```bash
+python3 comparative_analysis/build_metrics_presence_excel.py
+```
+
+Por defecto genera:
+
+- `comparative_analysis/output/metrics_presence_matrix.xlsx`
+
+El Excel se arma sobre el CSV consolidado y aplica:
+
+- agrupacion visual por `Section`
+- formato de encabezados
+- colores para `true` y `false`
+- celdas congeladas
+- autofiltro
+- anchos de columna ajustados
 
 ## Ejemplos completos
 

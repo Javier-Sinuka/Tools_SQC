@@ -1,0 +1,14 @@
+project,branch,metric,date,value
+Javier-Sinuka_ion-core-,,bugs,2026-05-15T14:35:12+0000,87
+Javier-Sinuka_ion-core-,,vulnerabilities,2026-05-15T14:35:12+0000,22
+Javier-Sinuka_ion-core-,,security_hotspots,2026-05-15T14:35:12+0000,158
+Javier-Sinuka_ion-core-,,code_smells,2026-05-15T14:35:12+0000,3305
+Javier-Sinuka_ion-core-,,coverage,2026-05-15T14:35:12+0000,0.0
+Javier-Sinuka_ion-core-,,line_coverage,2026-05-15T14:35:12+0000,0.0
+Javier-Sinuka_ion-core-,,branch_coverage,2026-05-15T14:35:12+0000,
+Javier-Sinuka_ion-core-,,duplicated_lines_density,2026-05-15T14:35:12+0000,4.4
+Javier-Sinuka_ion-core-,,ncloc,2026-05-15T14:35:12+0000,94418
+Javier-Sinuka_ion-core-,,complexity,2026-05-15T14:35:12+0000,12189
+Javier-Sinuka_ion-core-,,cognitive_complexity,2026-05-15T14:35:12+0000,14403
+Javier-Sinuka_ion-core-,,sqale_index,2026-05-15T14:35:12+0000,23492
+Javier-Sinuka_ion-core-,,violations,2026-05-15T14:35:12+0000,3414

@@ -1,0 +1,4 @@
+directory,key,path,qualifier,ncloc,lines,functions,statements,complexity,cognitive_complexity,coverage,line_coverage,branch_coverage,duplicated_lines_density,bugs,vulnerabilities,security_hotspots,code_smells,violations,sqale_index,reliability_rating,security_rating,sqale_rating
+inc,Javier-Sinuka_ion-core-:inc,inc,DIR,7004,15140,0,0,0,0,,,,2.0,2,0,0,140,142,1521,5.0,1.0,1.0
+scripts,Javier-Sinuka_ion-core-:scripts,scripts,DIR,935,1217,,,,,,,,20.0,0,0,1,41,41,127,1.0,1.0,1.0
+src,Javier-Sinuka_ion-core-:src,src,DIR,86479,120248,2080,50523,12189,14403,0.0,0.0,,4.6,85,22,157,3124,3231,21844,5.0,4.0,1.0

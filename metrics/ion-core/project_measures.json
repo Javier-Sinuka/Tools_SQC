@@ -1,0 +1,197 @@
+{
+  "component": {
+    "key": "Javier-Sinuka_ion-core-",
+    "name": "ion-core",
+    "qualifier": "TRK",
+    "branch": null,
+    "measures": [
+      {
+        "metric": "complexity",
+        "value": "12189"
+      },
+      {
+        "metric": "functions",
+        "value": "2080"
+      },
+      {
+        "metric": "statements",
+        "value": "50523"
+      },
+      {
+        "metric": "sqale_index",
+        "value": "23492",
+        "bestValue": false
+      },
+      {
+        "metric": "sqale_rating",
+        "value": "1.0",
+        "bestValue": true
+      },
+      {
+        "metric": "bugs",
+        "value": "87",
+        "bestValue": false
+      },
+      {
+        "metric": "ncloc",
+        "value": "94418"
+      },
+      {
+        "metric": "reliability_remediation_effort",
+        "value": "922",
+        "bestValue": false
+      },
+      {
+        "metric": "lines",
+        "value": "136605"
+      },
+      {
+        "metric": "reliability_rating",
+        "value": "5.0",
+        "bestValue": false
+      },
+      {
+        "metric": "code_smells",
+        "value": "3305",
+        "bestValue": false
+      },
+      {
+        "metric": "security_rating",
+        "value": "4.0",
+        "bestValue": false
+      },
+      {
+        "metric": "sqale_debt_ratio",
+        "value": "0.8",
+        "bestValue": false
+      },
+      {
+        "metric": "comment_lines_density",
+        "value": "16.6",
+        "bestValue": false
+      },
+      {
+        "metric": "comment_lines",
+        "value": "18820"
+      },
+      {
+        "metric": "cognitive_complexity",
+        "value": "14403",
+        "bestValue": false
+      },
+      {
+        "metric": "files",
+        "value": "205"
+      },
+      {
+        "metric": "vulnerabilities",
+        "value": "22",
+        "bestValue": false
+      },
+      {
+        "metric": "duplicated_lines_density",
+        "value": "4.4",
+        "bestValue": false
+      },
+      {
+        "metric": "duplicated_lines",
+        "value": "6029",
+        "bestValue": false
+      },
+      {
+        "metric": "security_remediation_effort",
+        "value": "345",
+        "bestValue": false
+      },
+      {
+        "metric": "security_hotspots_reviewed",
+        "value": "0.0",
+        "bestValue": false
+      },
+      {
+        "metric": "accepted_issues",
+        "value": "0",
+        "bestValue": true
+      },
+      {
+        "metric": "lines_to_cover",
+        "value": "46303"
+      },
+      {
+        "metric": "duplicated_files",
+        "value": "47",
+        "bestValue": false
+      },
+      {
+        "metric": "line_coverage",
+        "value": "0.0",
+        "bestValue": false
+      },
+      {
+        "metric": "coverage",
+        "value": "0.0",
+        "bestValue": false
+      },
+      {
+        "metric": "violations",
+        "value": "3414",
+        "bestValue": false
+      },
+      {
+        "metric": "security_hotspots",
+        "value": "158",
+        "bestValue": false
+      },
+      {
+        "metric": "security_review_rating",
+        "value": "5.0",
+        "bestValue": false
+      },
+      {
+        "metric": "uncovered_lines",
+        "value": "46303",
+        "bestValue": false
+      },
+      {
+        "metric": "duplicated_blocks",
+        "value": "211",
+        "bestValue": false
+      },
+      {
+        "metric": "open_issues",
+        "value": "3414",
+        "bestValue": false
+      },
+      {
+        "metric": "blocker_violations",
+        "value": "101",
+        "bestValue": false
+      },
+      {
+        "metric": "minor_violations",
+        "value": "1163",
+        "bestValue": false
+      },
+      {
+        "metric": "info_violations",
+        "value": "170",
+        "bestValue": false
+      },
+      {
+        "metric": "major_violations",
+        "value": "1581",
+        "bestValue": false
+      },
+      {
+        "metric": "false_positive_issues",
+        "value": "0",
+        "bestValue": true
+      },
+      {
+        "metric": "critical_violations",
+        "value": "399",
+        "bestValue": false
+      }
+    ]
+  }
+}

@@ -3,3 +3,9 @@ __pycache__/*
 doc/guia_gitlab_pipelines_runner_docker.md
 comparative_analysis/output/*
 !comparative_analysis/output/.gitkeep
+!comparative_analysis/output/boolean_matrix/
+comparative_analysis/output/boolean_matrix/*
+!comparative_analysis/output/boolean_matrix/.gitkeep
+!comparative_analysis/output/value_matrix/
+comparative_analysis/output/value_matrix/*
+!comparative_analysis/output/value_matrix/.gitkeep

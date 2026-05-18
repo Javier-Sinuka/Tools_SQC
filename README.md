@@ -113,51 +113,72 @@ python3 export_sonar_metrics.py --output-dir "metrics/otra_carpeta/" --force
 
 La carpeta [comparative_analysis](/home/javier/Documents/HDTNProject/sqc/tools_sqc/comparative_analysis) contiene:
 
-- [build_metrics_presence_matrix.py](/home/javier/Documents/HDTNProject/sqc/tools_sqc/comparative_analysis/build_metrics_presence_matrix.py): genera la matriz booleana comparativa a partir de `metrics/*/project_measures.csv`.
-- [build_metrics_presence_excel.py](/home/javier/Documents/HDTNProject/sqc/tools_sqc/comparative_analysis/build_metrics_presence_excel.py): toma el CSV consolidado y genera una tabla Excel agrupada usando `pandas + openpyxl`.
+- [build_metrics_matrix.py](/home/javier/Documents/HDTNProject/sqc/tools_sqc/comparative_analysis/build_metrics_matrix.py): genera matrices booleanas, matrices de valores y sus salidas `CSV`, `Markdown` o `Excel`.
 - [metric_definitions.py](/home/javier/Documents/HDTNProject/sqc/tools_sqc/comparative_analysis/metric_definitions.py): definicion centralizada de las secciones y metricas 1.1 a 1.11.
+- [excel_formatting.py](/home/javier/Documents/HDTNProject/sqc/tools_sqc/comparative_analysis/excel_formatting.py): formato comun para los archivos Excel.
 
-### Paso 1: construir la matriz booleana
+### Matriz booleana
 
 Para construir la tabla booleana entre implementaciones a partir de los CSV ya descargados en `metrics/`:
 
 ```bash
-python3 comparative_analysis/build_metrics_presence_matrix.py
+python3 comparative_analysis/build_metrics_matrix.py --matrix-type boolean
 ```
 
 Por defecto genera:
 
-- `comparative_analysis/output/metrics_presence_matrix.csv`
-- `comparative_analysis/output/metrics_presence_matrix.md`
+- `comparative_analysis/output/boolean_matrix/metrics_presence_matrix.csv`
+- `comparative_analysis/output/boolean_matrix/metrics_presence_matrix.md`
+- `comparative_analysis/output/boolean_matrix/metrics_presence_matrix.xlsx`
 
 Se marca `true` cuando una metrica existe en `project_measures.csv` y su `value` no esta vacio. Si la metrica no fue exportada o aparece sin valor, se marca `false`.
 
 Tambien se pueden cambiar las rutas:
 
 ```bash
-python3 comparative_analysis/build_metrics_presence_matrix.py \
+python3 comparative_analysis/build_metrics_matrix.py \
+  --matrix-type boolean \
   --metrics-dir "metrics" \
-  --output-csv "comparative_analysis/output/metrics_presence_matrix.csv" \
-  --output-md "comparative_analysis/output/metrics_presence_matrix.md"
+  --output-dir "comparative_analysis/output"
 ```
 
-### Paso 2: generar la tabla Excel
+### Matriz de valores
 
-Para crear un `.xlsx` legible y agrupado por seccion:
+Para construir la misma tabla, pero mostrando el valor de cada metrica:
 
 ```bash
-python3 comparative_analysis/build_metrics_presence_excel.py
+python3 comparative_analysis/build_metrics_matrix.py --matrix-type value
 ```
 
 Por defecto genera:
 
-- `comparative_analysis/output/metrics_presence_matrix.xlsx`
+- `comparative_analysis/output/value_matrix/metrics_value_matrix.csv`
+- `comparative_analysis/output/value_matrix/metrics_value_matrix.md`
+- `comparative_analysis/output/value_matrix/metrics_value_matrix.xlsx`
 
-El Excel se arma sobre el CSV consolidado y aplica:
+Si una metrica existe y tiene `value`, la celda muestra ese valor. Por ejemplo, si `BP` tiene `bugs = 5`, la celda `Bugs / BP` queda con `5`. Si la metrica no existe o su `value` esta vacio, la celda queda vacia.
+
+### Ejecucion completa
+
+Para generar ambas matrices en `CSV`, `Markdown` y `Excel`:
+
+```bash
+python3 comparative_analysis/build_metrics_matrix.py
+```
+
+Tambien se puede limitar el formato de salida:
+
+```bash
+python3 comparative_analysis/build_metrics_matrix.py --matrix-type both --formats xlsx
+```
+
+### Formato Excel
+
+Los Excel se arman sobre los CSV consolidados y aplican:
 
 - agrupacion visual por `Section`
 - formato de encabezados
-- colores para `true` y `false`
+- colores para presencia o ausencia de valor
 - celdas congeladas
 - autofiltro
 - anchos de columna ajustados
